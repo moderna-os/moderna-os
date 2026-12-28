@@ -1,23 +1,23 @@
 Architectures: amd64
 Codename: moderna
-Date: Mon, 28 Dec 2026 11:44:37 +0000
+Date: Mon, 28 Dec 2026 16:48:15 +0000
 Description: Собствени пакети на Moderna OS
 Label: Moderna OS
 Origin: Moderna OS
 Suite: stable
 MD5Sum:
- daffdb683c8aef99f91008b9ff6db98b             5025 Packages
- 4cd374c90e6a5b9d2ec1b7a17c920a23             2433 Packages.gz
- b7776567fa532bdcc23fee3ec8b0594c              189 Release
+ 5018c2ccc1080dca945dbf0cd82472f1             5025 Packages
+ c5f0b3da15fe43b56d0775358c736d57             2435 Packages.gz
+ ed35e10b8776612e8297e61686fb8ffc              189 Release
 SHA1:
- ab8c8b18db12f46f02e710f8a6698233b1bcf425             5025 Packages
- 7568f16e58432e5df0d7dec996268b5b3f18d94d             2433 Packages.gz
- 602d7e9cce980ec1de27bc8ae37e57ab15bbc688              189 Release
+ ab425e9fd9f774f9a7b26086983895d7120147e1             5025 Packages
+ 03fa18fa78167811cb6d3335c7cb474bf27a8958             2435 Packages.gz
+ 0c0aa151199cd7d74253b8df69dfefa8d39628a2              189 Release
 SHA256:
- f2adf3553cb7d164e8b5a8a252e086d2d97f9a612d69673ad939b9cd57339d8a             5025 Packages
- 4be8ec2311a33afe3f2b6366f99337b19677bffc4f0d3a3aef535bae286b18d6             2433 Packages.gz
- 0f0e6021c7f9a6bea6222a262e0e076513ee99dd4c08cea39e0fbc7f7b076c25              189 Release
+ 8dce0561dde166ba98d776120ab95b1ec44853b9299f2190113dadd8038a1e70             5025 Packages
+ f7b72699a6e7f6c2ce57c6b834de724855e6f194ee94d01cce490c53e1577d87             2435 Packages.gz
+ e1ede64786560f089a69fde4e662854aa2ce24cd718272b50b81460aa4931988              189 Release
 SHA512:
- 10ea3e409931daa77eafba06a349354729aa46500cdead2ce30f71301dfcf59b7c3ca475f153744e18eee43133018627cd63cbbfb6cbe25ee0f1d90fb78b1f2e             5025 Packages
- 42bbc75744100920167470e0f4085f4459b5347c067a0d5bc44d36a51bdc29081e450d087b0709fa16e7b1e38890289bbac6cb13ebcd6e1dc406adedf0afa3bc             2433 Packages.gz
- 1a60f030a642cfbcb57cc30ad7932c46acac855bbfc74c66bcd6263594c72a95d11b2d34c48ab56e3aefa964e6b18e7f45356a538cdd7f23f2ba3121e5a472cc              189 Release
+ 5fe8c3d93bfdcacfbf2445d89ab44a99e84639db9732ff59f429a823178e91b31565ca0d5cb6c1169b85506815eb181e10008b7983ef2a9ba1d39d7f24a49e82             5025 Packages
+ b010909bd085317dbfc8440a7c2c11b5060d3ef9c30f779ecf2d9bf78f7e5a1451d3aa25712aaf4b7f34d1ea5a6ce0441a69518ef510b4b0ca95fff7effc9057             2435 Packages.gz
+ 2f490a94d9bf76f5c483dd63ca5e57f7cab90ddf670a65918fb0e56eb22d6f4fbe301a12ddd6fd9564a9439029c6f1967425557935c38807da13098cc548d189              189 Release
