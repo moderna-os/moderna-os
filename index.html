@@ -12,10 +12,12 @@
 *{box-sizing:border-box}
 body{margin:0;background:#050712;color:#dbe4f7;font:17px/1.65 Inter,system-ui,sans-serif}
 main{max-width:860px;margin:0 auto;padding:0 20px 60px}
-header{text-align:center;padding:48px 20px 8px}
-header img{width:112px;height:112px}
+header{display:flex;align-items:center;justify-content:center;gap:32px;padding:48px 20px 8px;text-align:left}
+header .tekst{max-width:560px}
+header img{width:120px;height:120px;flex-shrink:0}
 h1{font-size:2.4rem;margin:.3em 0 .1em;letter-spacing:.02em}
-header p{max-width:620px;margin:.4em auto;color:#a9b8dc}
+header p{margin:.4em 0;color:#a9b8dc}
+@media(max-width:640px){header{flex-direction:column;text-align:center}}
 .buton{display:inline-block;margin-top:18px;padding:12px 30px;border-radius:40px;background:#1b6fd0;color:#fff;text-decoration:none;font-weight:600}
 h2{margin-top:2em;font-size:1.35rem;color:#8fc2ff}
 figure{margin:24px 0}
@@ -34,10 +36,12 @@ footer{text-align:center;color:#66759a;font-size:.85rem;padding:24px}
 </head>
 <body>
 <header>
-<img src="img/logo.png" alt="Знакът на Moderna OS">
+<div class="tekst">
 <h1>Moderna OS</h1>
 <p><b>Свободна операционна система</b> — с отворен код, без лиценз за плащане, без чужди очи върху теб. Българска, за дома и офиса. Пускаш я от флашка, разглеждаш я, а ако ти хареса, я инсталираш. Стъпва на Debian (Linux) с KDE Plasma.</p>
 <a class="buton" href="#svalyane">Сваляне</a>
+</div>
+<img src="img/logo.png" alt="Знакът на Moderna OS">
 </header>
 <main>
 <h2>Защо свободна</h2>
@@ -74,6 +78,13 @@ footer{text-align:center;color:#66759a;font-size:.85rem;padding:24px}
 <li>camera-ng за гледане на IP камери и optimize-ng за настройка според компютъра (двете са пробни).</li>
 <li>Наш вид: стъклено топче вместо бутон „Старт“, теми, тапети и звуци при вход и изход.</li>
 </ul>
+
+<h2>Предстои в следващото издание</h2>
+<ul>
+<li><b>Туба</b> – търсиш и слушаш музика от YouTube, само звук, без реклами.</li>
+<li><b>drv-marka</b> – проверка и инсталиране на драйвери за компютъра.</li>
+</ul>
+<p>Работим по ново издание — тези програми ще влязат в него.</p>
 
 <h2>Какво ти трябва</h2>
 <ul>
