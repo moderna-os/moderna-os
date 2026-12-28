@@ -1,0 +1,113 @@
+Package: boot-marka
+Version: 0.6.1
+Architecture: all
+Maintainer: Nikolay Gurzov <351854558+nikogurzov@users.noreply.github.com>
+Installed-Size: 124
+Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), python3-pil, ffmpeg, plymouth, plymouth-themes, grub-common, initramfs-tools | dracut, pkexec | policykit-1
+Filename: ./boot-marka_0.6.1_all.deb
+Size: 29652
+MD5sum: 537098175ba5122c4a5c5497ef06f994
+SHA1: 9edb77b249ca67e1d3d1cee939657985d0ecd8a8
+SHA256: f7dd85a6ba80dbfd257885eb8a8dcff6142a730282d6a7475d5f8b8c79a53ea4
+Section: admin
+Priority: optional
+Homepage: https://github.com/nikogurzov/boot-marka
+Description: анимация при зареждане, тих старт и GRUB за Debian — с картинки
+ Избираш анимацията при зареждане (Plymouth) от галерия с живи миниатюри
+ или правиш своя от GIF, видео или лого; махаш текста на ядрото от екрана;
+ настройваш менюто на GRUB. Всичко се връща с едно натискане.
+ Boot splash (Plymouth) gallery and custom animations from GIF/video,
+ quiet boot and GRUB settings for Debian, with undo.
+
+Package: drv-marka
+Version: 0.6.0
+Architecture: all
+Maintainer: Nikolay Gurzov <351854558+nikogurzov@users.noreply.github.com>
+Installed-Size: 116
+Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-4.0, pciutils, kmod, pkexec | policykit-1
+Recommends: isenkram-cli
+Conflicts: draiveri
+Replaces: draiveri
+Provides: draiveri
+Filename: ./drv-marka_0.6.0_all.deb
+Size: 26788
+MD5sum: 711b1dc27b8e0fac4aa3e01975133d24
+SHA1: debcd45c756f97d0d9e6c3af540eecaea230a237
+SHA256: bb2ec809cd98d5765ff414de1af3c55bb4b19a851bf325b950258574242c6b38
+Section: admin
+Priority: optional
+Homepage: https://github.com/nikogurzov/drv-marka
+Description: проверка, търсене и инсталиране на драйвери за Debian
+ След нова инсталация проверява кои драйвери и кой фърмуер липсват,
+ намира правилните пакети за хардуера (modalias, isenkram, nvidia-detect),
+ инсталира ги с едно натискане и може да върне всичко както е било.
+ Check, find and install drivers and firmware on Debian, with undo.
+
+Package: moderna-tema
+Version: 1.1
+Architecture: all
+Maintainer: Moderna OS
+Depends: plymouth
+Filename: ./moderna-tema_1.1_all.deb
+Size: 96225024
+MD5sum: f6b08261c3800dddabc6a1ac6397d321
+SHA1: 94be8baf896dce063c847f1eeb32a7f539fcfc0e
+SHA256: 59ada20b0120f97978da7bbbe353b4b1a7e426192af34f2893af7666c00bb424
+Description: Видът на Moderna OS
+
+Package: power-marka
+Version: 1.0.1
+Architecture: all
+Maintainer: Palamarka <https://tech.palamarka.com>
+Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.4), pkexec | policykit-1, systemd
+Recommends: gnome-settings-daemon
+Conflicts: power-plus
+Replaces: power-plus
+Provides: power-plus
+Filename: ./power-marka_1.0.1_all.deb
+Size: 6728
+MD5sum: e8c4de61296967166427aef812cea620
+SHA1: a295d693010ecdba242c214dc306535bb1bebe30
+SHA256: 1f57a9709a49c8323b2e1f03da0ee08ed788402065fd593c34eaff353d8a1379
+Section: gnome
+Priority: optional
+Homepage: https://tech.palamarka.com
+Description: power settings GNOME hides
+ power-marka (formerly Power Plus) adds the power options missing from GNOME Settings:
+ any screen blank delay (not only up to 15 minutes), automatic
+ suspend on AC and battery, and what happens when the laptop lid
+ is closed (on battery, plugged in, with an external monitor).
+ Bulgarian and English interface.
+
+Package: printer-ng
+Version: 0.1
+Architecture: all
+Maintainer: SimNet OS
+Depends: python3, python3-pyqt6, cups-client
+Recommends: skanpage | simple-scan, libreoffice-writer, libreoffice-calc
+Filename: ./printer-ng_0.1_all.deb
+Size: 4184
+MD5sum: 694df81c17dbbd6cac801cb49d859bff
+SHA1: bc3bbef0d7ffeb2422da6a4376d8f1fed6ccc332
+SHA256: 2ec778466509d15e823547cc215f8c14fb7ddc721b8f734d2fffb4e096f9d651
+Description: Печат с едно пускане на файл (SimNet)
+
+Package: tuba-ng
+Version: 0.2
+Architecture: all
+Maintainer: Nikolay Gurzov <351854558+nikogurzov@users.noreply.github.com>
+Installed-Size: 28
+Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), mpv, yt-dlp, python3-secretstorage
+Recommends: gir1.2-ayatanaappindicator3-0.1
+Filename: ./tuba-ng_0.2_all.deb
+Size: 8288
+MD5sum: 9143043182245aa82c6e21e170183033
+SHA1: 2cc9ee2d0e654f9b1d48c8646218bc2763bf0f48
+SHA256: c4b9e216aba7225e3c15dfdc8f48e9b135b7dbc919d5b90e4cb313046936ccae
+Section: sound
+Priority: optional
+Description: търсачка и плеър за музика от YouTube, само звук
+ Търсиш песен, пуска се само звукът, без видео и реклами. Вход не е нужен;
+ по желание — през браузъра, в който вече си влязъл, за лични любими.
+ YouTube audio-only search and player, with optional browser-based login.
+

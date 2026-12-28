@@ -1,0 +1,33 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: moderna
+Date: Mon, 28 Dec 2026 11:35:52 +0000
+Description: Собствени пакети на Moderna OS
+Label: Moderna OS
+Origin: Moderna OS
+Suite: stable
+MD5Sum:
+ 2bdfad4979724e6fd1d3e03fbe774d21             5093 Packages
+ dd949ea9e0f03f4a926e0e26b8c76840             2436 Packages.gz
+ cf27952c4ed7ed004c4d061322531642              189 Release
+SHA1:
+ 9a77825ec77a8b3777d0c6b10de4f71bcd28d256             5093 Packages
+ 93972901afbb47d8bcc4fc8b411ccda35a43506d             2436 Packages.gz
+ 658ad7e1f16ea34f03e690ea4cfc08a73d416f0c              189 Release
+SHA256:
+ 79f860127225d9697c00397f23842d6d37a02379501daa21de321dd34aaa43da             5093 Packages
+ de3b86af23c103c670e0f2c560ce9095c5769af45db64184944331bfd892ac93             2436 Packages.gz
+ 502d8c090ced0a794285ff749dedd83c90210adb59413640272d6262a01e645c              189 Release
+SHA512:
+ 08b4e2216a230d6a5366a7ef698a402c18b2ec1208854a3606e573e60b9f2279d58fe9626be5f8c07646606d455ab25d17fdf154efcc04784758b7ed8be52997             5093 Packages
+ 784a6b7057ce92149c7af77a6e873ca4f84a539434f67b27066c9eac1d34c92002d7526c85537e2883e1d05770c730d2fc92ef9955f4917f1c381fafbb2681be             2436 Packages.gz
+ da44f5eb144a95392a45ad6893972b0787cfbe6605c15818a248ff6a3327cd72bc1bd218c6d0e82f7d8b1ad2e2ee70eb297c8d2bbc92374a699cd3779c212c47              189 Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQo1kRwadOaloIDPHGLGnOdWIH63gUCazJJmAAKCRCLGnOdWIH6
+3uF+AQC/pjPOyvttzKuNVnDCoFXGHhZobWuv/BkO+DbL127sdQD+NkqjmcN39g/0
+b1TnQg+UzcduWDeQE4b2hte7Txrs2Qg=
+=dmYE
+-----END PGP SIGNATURE-----
