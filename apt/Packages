@@ -110,16 +110,16 @@ SHA256: 5ecdcfadcc608853343f69c0848fa142c2596abbce09a6e86f9019675d3ae00a
 Description: Печат с едно пускане на файл (SimNet)
 
 Package: tuba-ng
-Version: 0.6
+Version: 0.7
 Architecture: all
 Maintainer: Nikolay Gurzov <351854558+nikogurzov@users.noreply.github.com>
 Installed-Size: 28
 Depends: python3 (>= 3.9), python3-pyside6.qtwidgets, mpv, yt-dlp, python3-secretstorage
-Filename: ./tuba-ng_0.6_all.deb
-Size: 8184
-MD5sum: f35a4283d7950fcb2d09556c0623ec4c
-SHA1: 3f4ed14a15c071968e7a09ac5b6509090ba31a0b
-SHA256: a4cdd66a8f7d625187b4a8892747c4c394fddd9906d6a733b939d8a7578fda29
+Filename: ./tuba-ng_0.7_all.deb
+Size: 8072
+MD5sum: f457cc3063f19a660c9102b19560f1cf
+SHA1: 99494db907fe5ec58c276e702ffaac084e73fbbb
+SHA256: 94f13e3e8c9581844b9c876b3bcf268dedef8390adfe151013adef1d11ef64e7
 Section: sound
 Priority: optional
 Description: търсачка и плеър за музика от YouTube, само звук
