@@ -1,14 +1,31 @@
+Package: amp-ng
+Version: 0.2
+Architecture: all
+Maintainer: Nikolay Gurzov <351854558+nikogurzov@users.noreply.github.com>
+Installed-Size: 48
+Depends: python3 (>= 3.9), gir1.2-gtk-4.0, gir1.2-gstreamer-1.0, gir1.2-pango-1.0, gir1.2-gdkpixbuf-2.0, gstreamer1.0-plugins-good, python3-gi
+Filename: ./amp-ng_0.2_all.deb
+Size: 38572
+MD5sum: 72e2d23d77d181df1a21318edbbcb27d
+SHA1: 84919b382c05b1f0d65e11db17da37e2369da353
+SHA256: f27d08c65f24eb92a2a777666d55e8b2ba984f6fe5dd4fa83e7732498d470293
+Section: sound
+Priority: optional
+Description: ретро музикален плейър (GTK4 + GStreamer)
+ LCD с големи цифри, бягащо заглавие, спектър, 10-лентов еквалайзер,
+ плейлист с влачене, радио по адрес.
+
 Package: boot-marka
-Version: 0.6.1
+Version: 0.6.2
 Architecture: all
 Maintainer: Nikolay Gurzov <351854558+nikogurzov@users.noreply.github.com>
 Installed-Size: 124
 Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), python3-pil, ffmpeg, plymouth, plymouth-themes, grub-common, initramfs-tools | dracut, pkexec | policykit-1
-Filename: ./boot-marka_0.6.1_all.deb
-Size: 29652
-MD5sum: 537098175ba5122c4a5c5497ef06f994
-SHA1: 9edb77b249ca67e1d3d1cee939657985d0ecd8a8
-SHA256: f7dd85a6ba80dbfd257885eb8a8dcff6142a730282d6a7475d5f8b8c79a53ea4
+Filename: ./boot-marka_0.6.2_all.deb
+Size: 30028
+MD5sum: cc5b6e7473a77edb36d3a6f23cf7ad69
+SHA1: b5bdbd732f51263b44a0c7f5b21087f604e44f59
+SHA256: de794d2fa014373a39f16a4ca1504917eeb673cd374e032b427e45a7a5d423fe
 Section: admin
 Priority: optional
 Homepage: https://github.com/nikogurzov/boot-marka
@@ -20,7 +37,7 @@ Description: анимация при зареждане, тих старт и GR
  quiet boot and GRUB settings for Debian, with undo.
 
 Package: drv-marka
-Version: 0.6.0
+Version: 0.6.1
 Architecture: all
 Maintainer: Nikolay Gurzov <351854558+nikogurzov@users.noreply.github.com>
 Installed-Size: 116
@@ -29,11 +46,11 @@ Recommends: isenkram-cli
 Conflicts: draiveri
 Replaces: draiveri
 Provides: draiveri
-Filename: ./drv-marka_0.6.0_all.deb
-Size: 26788
-MD5sum: 711b1dc27b8e0fac4aa3e01975133d24
-SHA1: debcd45c756f97d0d9e6c3af540eecaea230a237
-SHA256: bb2ec809cd98d5765ff414de1af3c55bb4b19a851bf325b950258574242c6b38
+Filename: ./drv-marka_0.6.1_all.deb
+Size: 27208
+MD5sum: 3bccba5080a35659919e262e78ac949b
+SHA1: a19f437cbf7ce2aec28b6b0eb86cce56715a042a
+SHA256: b1da73da6e3eafedc6cb30629ef54608250840198522932760ed2b12e2d8f1ab
 Section: admin
 Priority: optional
 Homepage: https://github.com/nikogurzov/drv-marka
@@ -49,14 +66,14 @@ Architecture: all
 Maintainer: Moderna OS
 Depends: plymouth
 Filename: ./moderna-tema_1.1_all.deb
-Size: 96225024
-MD5sum: f6b08261c3800dddabc6a1ac6397d321
-SHA1: 94be8baf896dce063c847f1eeb32a7f539fcfc0e
-SHA256: 59ada20b0120f97978da7bbbe353b4b1a7e426192af34f2893af7666c00bb424
+Size: 87856428
+MD5sum: 5c34c8947b616580498e537471b04d50
+SHA1: c16140a33e874d5c168f1c74023431e504275b69
+SHA256: 59d256827eb055ad37c2063c8b36a7dd91770732f0b05ce1c15be371440664d2
 Description: Видът на Moderna OS
 
 Package: power-marka
-Version: 1.0.1
+Version: 1.0.2
 Architecture: all
 Maintainer: Palamarka <https://tech.palamarka.com>
 Depends: python3, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.4), pkexec | policykit-1, systemd
@@ -64,11 +81,11 @@ Recommends: gnome-settings-daemon
 Conflicts: power-plus
 Replaces: power-plus
 Provides: power-plus
-Filename: ./power-marka_1.0.1_all.deb
-Size: 6728
-MD5sum: e8c4de61296967166427aef812cea620
-SHA1: a295d693010ecdba242c214dc306535bb1bebe30
-SHA256: 1f57a9709a49c8323b2e1f03da0ee08ed788402065fd593c34eaff353d8a1379
+Filename: ./power-marka_1.0.2_all.deb
+Size: 7080
+MD5sum: 5397802dc795c14c9266122af58bb43e
+SHA1: 74a5ce3fd5ddbbb5c6d847e201c940059a930129
+SHA256: 588dcf655497e66e1d8206153d50346ba1a92f67127f678b5b7afddb86911e34
 Section: gnome
 Priority: optional
 Homepage: https://tech.palamarka.com
@@ -80,29 +97,29 @@ Description: power settings GNOME hides
  Bulgarian and English interface.
 
 Package: printer-ng
-Version: 0.1
+Version: 0.2
 Architecture: all
 Maintainer: SimNet OS
 Depends: python3, python3-pyqt6, cups-client
 Recommends: skanpage | simple-scan, libreoffice-writer, libreoffice-calc
-Filename: ./printer-ng_0.1_all.deb
-Size: 4184
-MD5sum: 694df81c17dbbd6cac801cb49d859bff
-SHA1: bc3bbef0d7ffeb2422da6a4376d8f1fed6ccc332
-SHA256: 2ec778466509d15e823547cc215f8c14fb7ddc721b8f734d2fffb4e096f9d651
+Filename: ./printer-ng_0.2_all.deb
+Size: 4560
+MD5sum: 8c1ad6c5f0b54e4f2728c4aeaefec3cd
+SHA1: 488ed6be9b23672a6cd4bce3bc7947de09e94c34
+SHA256: 5ecdcfadcc608853343f69c0848fa142c2596abbce09a6e86f9019675d3ae00a
 Description: Печат с едно пускане на файл (SimNet)
 
 Package: tuba-ng
-Version: 0.5
+Version: 0.6
 Architecture: all
 Maintainer: Nikolay Gurzov <351854558+nikogurzov@users.noreply.github.com>
 Installed-Size: 28
 Depends: python3 (>= 3.9), python3-pyside6.qtwidgets, mpv, yt-dlp, python3-secretstorage
-Filename: ./tuba-ng_0.5_all.deb
-Size: 7760
-MD5sum: 50afdbf8b056f6054af33fd93af289fa
-SHA1: 2c54dccc700713b4106dc482c797eff9e3411669
-SHA256: 4c2f40b976d31163771f87c9785f5b7a894c99b28cc9996cfde8a5867cf18696
+Filename: ./tuba-ng_0.6_all.deb
+Size: 8184
+MD5sum: f35a4283d7950fcb2d09556c0623ec4c
+SHA1: 3f4ed14a15c071968e7a09ac5b6509090ba31a0b
+SHA256: a4cdd66a8f7d625187b4a8892747c4c394fddd9906d6a733b939d8a7578fda29
 Section: sound
 Priority: optional
 Description: търсачка и плеър за музика от YouTube, само звук
