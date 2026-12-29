@@ -3,32 +3,32 @@ Hash: SHA512
 
 Architectures: amd64
 Codename: moderna
-Date: Tue, 29 Dec 2026 09:41:53 +0000
+Date: Tue, 29 Dec 2026 09:55:00 +0000
 Description: Собствени пакети на Moderna OS
 Label: Moderna OS
 Origin: Moderna OS
 Suite: stable
 MD5Sum:
- fef4cf7fe3299738649f1e2d75fca646             5823 Packages
- 833f7421dc7d0fe0e7d2a150deaaf4c6             2734 Packages.gz
- 36d335abfa48145b58c6e736d9c6770a              189 Release
+ 8bb04ae0350a29324304fbe7fae56a73             5823 Packages
+ 7521ced87c2c6e959cfbe30eeb3adb15             2736 Packages.gz
+ 0eb95fcf8883002009bbb5b693f5dc12              189 Release
 SHA1:
- 54a31d1ef8bf53cc46fe11af070361e69036bff5             5823 Packages
- 48a161a2215cbeff14904a7f87450de3e2569918             2734 Packages.gz
- 22f5b9cd523a790acf071ed3eeaa9cb32dadb904              189 Release
+ 1db88c433de80a067e3bbfa7c093627336b7c7b6             5823 Packages
+ 5bd78741e367e61638fe7e31418eb93a878c1a6b             2736 Packages.gz
+ aa4116d75b04f2959f67f8cc26255659fff49017              189 Release
 SHA256:
- c2b5a49e0732a674b0887de44d050b82c0bf62afef5dc668502808de7e40987c             5823 Packages
- 8ea94902a962e3556a1078d3331a2c86f0c80ba33e966148398e5572e5532711             2734 Packages.gz
- 6656d6c647cf211a6e59a9db5a9722a2236c6fb5f936e0afbb044afb41d5cf9f              189 Release
+ a0e0e4673fc21db898b155217444c5bbdeed1f4446daee71b662d92d69910800             5823 Packages
+ 47844e03315f55db2de7375c6b31cb6b3d162a5c41d1777eb2a9e940c519bb6f             2736 Packages.gz
+ b711cb07cc481ec3da0408d86a7478fc950ca7716f3fb9a6f7c11f6f35cee77d              189 Release
 SHA512:
- 4f7e1c59de027dcfe80cb93c0d258456652d04cf09e2482cb3dcde180778e3fd31a6ca4250ee9d53a73994b768d9fcde83d7d0f529b3d4c465df2395ec511413             5823 Packages
- 23e32ae38b5fc8286e1dcd04daf725d721777cabae28c8711eb1ef53eb09d9ba18e86319720e995a2ef3ec6d01e593a103d6fc0d664a79a6e0e7ebcec7736fe4             2734 Packages.gz
- 438f50697664b6dbdd7492ab297545b5ec36a2480bb4fce8c191f2542f37a2f7b6bc04b0977f44b091627d1c79f0e79e5d497ec4ed92bc3785e37e8ac223ba5b              189 Release
+ b8509e021bbecd699078ea62b8220f6782cda1a536d9ca092a9a4bbdb2358f16ee70d25ac14af942b3e76e5faba1bbe3e2af00dddc9db41264096abb6ce6afee             5823 Packages
+ 9a750df59afcfe90b9e7fe1b7efd18391f090d9997020dec5b489708b1fb5ef087a8566d023885701c9e4298efb76247e6148f32e1cd39ccac4b504044ea88f2             2736 Packages.gz
+ 27d86f070f392da0ca0567cc218b36fb12df204bfa00f01af73c50fa198d005e05e07d71c66a224aa191969fdf6e5b81a84b97f963ec063627524cbbc4c09297              189 Release
 -----BEGIN PGP SIGNATURE-----
 
-iKQEARYKAEwWIQQo1kRwadOaloIDPHGLGnOdWIH63gUCazOAYS4cMzUxODU0NTU4
+iKQEARYKAEwWIQQo1kRwadOaloIDPHGLGnOdWIH63gUCazODdC4cMzUxODU0NTU4
 K25pa29ndXJ6b3ZAdXNlcnMubm9yZXBseS5naXRodWIuY29tAAoJEIsac51Ygfre
-gzsBAJSKZDBCnLWXwSIcjaKywwX2nJ0u76nQ8u99EceLKVHhAP9QqGoiFAxtVlvG
-djrERdCSzdA5V9ScG/WRJCFlk9VgCw==
-=BMee
+Ey0A/0iCQm0L10flluXbs0CRIFdfPu+l5nqOmprWfp8fXIZjAQCf1IOcufSxbU3g
+ltSYs5hnnUjSMRc+cCRbmFSxKhptDA==
+=kaWD
 -----END PGP SIGNATURE-----
