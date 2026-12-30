@@ -109,16 +109,16 @@ SHA1: 488ed6be9b23672a6cd4bce3bc7947de09e94c34
 SHA256: 5ecdcfadcc608853343f69c0848fa142c2596abbce09a6e86f9019675d3ae00a
 Description: Печат с едно пускане на файл (SimNet)
 
-Package: snimka-ng
+Package: snapshut-ng
 Version: 0.1
 Architecture: all
 Maintainer: Moderna OS
 Depends: timeshift
-Filename: ./snimka-ng_0.1_all.deb
-Size: 1824
-MD5sum: 8047dc0796fe8cfd5ea662e98233e770
-SHA1: ec27b03c3eede6d5c51b658d08714c3992a80afd
-SHA256: d68eaf052316ffca9754e27ffa45b7dbde832cee998d1b8f70e9faf41dbc2852
+Filename: ./snapshut-ng_0.1_all.deb
+Size: 1836
+MD5sum: a261d6a921aff11c687926a8aba4006a
+SHA1: ac13fbacaf9f880892e8bdfe77bea096aecd20de
+SHA256: f981b980cd23772e5372d943aa0d216a51ef450ed0871c8c93446e4cd06d1140
 Section: admin
 Priority: optional
 Description: Снимка на системата преди обновяване
