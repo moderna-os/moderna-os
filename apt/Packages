@@ -61,15 +61,15 @@ Description: проверка, търсене и инсталиране на д�
  Check, find and install drivers and firmware on Debian, with undo.
 
 Package: moderna-tema
-Version: 1.3
+Version: 1.5
 Architecture: all
 Maintainer: Moderna OS
 Depends: plymouth, initramfs-tools
-Filename: ./moderna-tema_1.3_all.deb
-Size: 87756456
-MD5sum: 597d3fa0b43c550948c10258f12ad46f
-SHA1: d59d6bc2d3138bab9aabfac0a221b3a435679eab
-SHA256: cb04eba9c2789271f2f49e519c28c65f1bf4f5ad110fb48ca1330f4bb88c5554
+Filename: ./moderna-tema_1.5_all.deb
+Size: 87989564
+MD5sum: 852fb06c594046bd00089180d2cbbca8
+SHA1: 94488cc889b41991caaa6352d2fdfa160cd0693f
+SHA256: c84aa4ca4639fb58c467478cec3dd4dd4eeb7a6564e5301299f4230e52c2266d
 Description: Видът на Moderna OS
 
 Package: power-marka
