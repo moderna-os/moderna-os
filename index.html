@@ -32,8 +32,13 @@ h2{margin-top:2.6em;font-size:1.45rem;color:#8fc2ff;font-weight:700;letter-spaci
 .badge{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:30px;padding:8px 16px;font-size:.88rem;color:#c3d2f2}
 .karti{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
 @media(max-width:640px){.karti{grid-template-columns:1fr}}
-.karta{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:20px 22px}
+.karta{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:20px 22px;transition:transform .15s ease,border-color .15s ease}
+.karta:hover{transform:translateY(-3px);border-color:rgba(143,194,255,.35)}
+.karta .znak{font-size:1.5rem;display:block;margin-bottom:8px}
 .karta b{color:#fff}
+.vazhno{background:rgba(255,214,90,.05);border:1px solid rgba(255,214,90,.18);border-radius:16px;padding:22px 26px;margin:18px 0}
+.vazhno h2{margin-top:0}
+.vazhno li::marker{color:#ffd65a}
 figure{margin:24px 0}
 figure img{width:100%;display:block;border-radius:14px;border:1px solid rgba(255,255,255,.1);box-shadow:0 20px 50px -24px rgba(0,0,0,.7)}
 figcaption{text-align:center;color:#7f8fb6;font-size:.9rem;padding-top:8px}
@@ -75,10 +80,10 @@ footer a:hover{text-decoration:underline}
 
 <h2>Защо свободна</h2>
 <div class="karti">
-<div class="karta"><b>Виждаш какво има вътре</b><br>Кодът е отворен, никой не го крие от теб.</div>
-<div class="karta"><b>Без лицензи за плащане</b><br>И без изтичащ пробен период.</div>
-<div class="karta"><b>Без следене и реклами</b><br>Нищо вградено в системата, което те наблюдава.</div>
-<div class="karta"><b>Твоя е</b><br>Поправяш, пренасяш и даваш на друг свободно.</div>
+<div class="karta"><span class="znak">🔍</span><b>Виждаш какво има вътре</b><br>Кодът е отворен, никой не го крие от теб.</div>
+<div class="karta"><span class="znak">💳</span><b>Без лицензи за плащане</b><br>И без изтичащ пробен период.</div>
+<div class="karta"><span class="znak">🛡️</span><b>Без следене и реклами</b><br>Нищо вградено в системата, което те наблюдава.</div>
+<div class="karta"><span class="znak">🔓</span><b>Твоя е</b><br>Поправяш, пренасяш и даваш на друг свободно.</div>
 </div>
 
 <h2>Разходка из системата</h2>
@@ -132,19 +137,21 @@ footer a:hover{text-decoration:underline}
 <li><a href="https://github.com/moderna-os/build">moderna-os/build</a> — скриптовете и настройките, с които се прави образът.</li>
 </ul>
 
+<div class="vazhno">
 <h2>Добре е да знаеш</h2>
 <ul>
-<li>Пробна версия, без гаранция. Преди инсталиране си направи копие на файловете: инсталаторът може да изтрие целия диск.</li>
+<li>Ранно издание, без гаранция. Преди инсталиране си направи копие на файловете: инсталаторът може да изтрие целия диск.</li>
 <li>За удобство след инсталиране системата не пита за парола при обновяване и инсталиране на програми от графичните прозорци. Това значи, че и всяка пусната от теб програма може да инсталира без питане.</li>
 <li>Шрифтовете на Microsoft (с приет автоматично лиценз), поддръжката за DVD и JamesDSP се свалят сами след инсталиране, когато има интернет.</li>
 <li>Съдържа програми и теми от трети страни под техните собствени лицензи. Не е официален продукт на Debian.</li>
 </ul>
+</div>
 
 </main>
 <footer>
 <hr style="max-width:680px;margin:0 auto 2.4em">
 <p>Moderna OS не пренаписва Debian — само му слага друго лице: нов изглед, друг избор от готови програми, малко свои джаджи отгоре. Самата система отдолу, цялата тежка работа и годините стабилност са дело на хората зад Debian и всичко, което е вградено в него. Направихме го, защото ни се стори хубава идея — с признателност към всички, които пишат и поддържат свободния софтуер, на който стъпваме.</p>
-<p class="podpis">Moderna OS · пробна версия · не е официален продукт на Debian</p>
+<p class="podpis">Moderna OS · ранно издание · не е официален продукт на Debian</p>
 </footer>
 </body>
 </html>
