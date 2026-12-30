@@ -109,6 +109,21 @@ SHA1: 488ed6be9b23672a6cd4bce3bc7947de09e94c34
 SHA256: 5ecdcfadcc608853343f69c0848fa142c2596abbce09a6e86f9019675d3ae00a
 Description: Печат с едно пускане на файл (SimNet)
 
+Package: snimka-ng
+Version: 0.1
+Architecture: all
+Maintainer: Moderna OS
+Depends: timeshift
+Filename: ./snimka-ng_0.1_all.deb
+Size: 1824
+MD5sum: 8047dc0796fe8cfd5ea662e98233e770
+SHA1: ec27b03c3eede6d5c51b658d08714c3992a80afd
+SHA256: d68eaf052316ffca9754e27ffa45b7dbde832cee998d1b8f70e9faf41dbc2852
+Section: admin
+Priority: optional
+Description: Снимка на системата преди обновяване
+ Прави снимка с timeshift преди apt да смени пакети; пази последните 3.
+
 Package: tuba-ng
 Version: 0.9
 Architecture: all
@@ -126,4 +141,20 @@ Description: търсачка и плеър за музика от YouTube, са
  Търсиш песен, пуска се само звукът, без видео и реклами. Вход не е нужен;
  по желание — през браузъра, в който вече си влязъл, за лични любими.
  YouTube audio-only search and player, with optional browser-based login.
+
+Package: windows-ng
+Version: 0.1
+Architecture: all
+Maintainer: Moderna OS
+Depends: flatpak, kdialog, konsole
+Filename: ./windows-ng_0.1_all.deb
+Size: 2976
+MD5sum: c5c3632e26fae59e8b293d9aa2144c29
+SHA1: 3b6c9281248bc8429c5e4a1d51f5ba88c0520ab5
+SHA256: 1d7aedaeb645198d2e1ebb4f28c84f7986243151e7c2354e3ed3f504c8429f13
+Section: utils
+Priority: optional
+Description: Windows приложения в Moderna OS
+ Обяснение, проверка на компютъра и инсталиране на Bottles при поискване.
+ Десен бутон върху .exe и .msi.
 
