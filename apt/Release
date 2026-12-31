@@ -1,19 +1,19 @@
 Architectures: amd64
 Codename: moderna
-Date: Thu, 31 Dec 2026 12:40:36 +0000
+Date: Thu, 31 Dec 2026 13:02:22 +0000
 Description: Собствени пакети на Moderna OS
 Label: Moderna OS
 Origin: Moderna OS
 Suite: stable
 MD5Sum:
- b810bd6082cf93d3220a2de4e3dc070b             6951 Packages
- 8fdab61c77a49ab28e47b7ebcf2c1cf9             3196 Packages.gz
+ 0d0e963b189361aacdd632b03c3bb7e9             6951 Packages
+ 1c7d1fc44bfe20bbc8443faa95ff32d3             3191 Packages.gz
 SHA1:
- 33211f4a0b92350e26c77926b8d13bb4e4089230             6951 Packages
- db60f65d79939dee45df137dce8f688709d4cc50             3196 Packages.gz
+ 08cb1d16b3e21b9a5511f1ff46b33ad3887a5f86             6951 Packages
+ 88ddbafecd1fdf05bf10677b4c05f21822271935             3191 Packages.gz
 SHA256:
- 08cb91138d4398c5f04f42ea7638f5868b84324532216f0f2c269b907a47b45a             6951 Packages
- b68aa85fe81717cfffb5adef15574efc13bcf56cde8069f71ea129c5dcb414d0             3196 Packages.gz
+ 3106ffe75d697b164205eeeb87f25d7209745633d6326e1632aaf494fbeb0b7a             6951 Packages
+ 31cd36b1383ada0344cf9798d0c9688a169b4e12775a8e7770ab0f8e578751e0             3191 Packages.gz
 SHA512:
- 4d0188055e05b342635b4a0d117b46b2e60c882308b5a7d0bb4fc8b8d8eb19ef1ce082180126c0a172b346a9f96433f16c506d3399c13288aeca399ef3dc8e30             6951 Packages
- 14394e5d3891892b6ec7244c2b564908f981498c337b6b939ea4cf878cf5e44d48fdeab10f424293ac8969a357836a634667da395b6060a0de28a68d84249275             3196 Packages.gz
+ 3196e122e997e9dae3725a8b10af01e57c724147ffcaf8015c9b5b4e9b1bdab0ae33913c08aca8a74e7e16e6543f3426ac1d7d01c7933047817e259cf0444708             6951 Packages
+ f140b04783b42db0a33e030c35b59667b6fd399bfe01ac925c9df3a156bfb2de67641a26e415ef64a3f9ec38f745be6162697fb2a041daab805e4cb7859ab523             3191 Packages.gz
