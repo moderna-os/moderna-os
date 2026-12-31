@@ -1,23 +1,19 @@
 Architectures: amd64
 Codename: moderna
-Date: Wed, 30 Dec 2026 18:03:40 +0000
+Date: Thu, 31 Dec 2026 11:07:29 +0000
 Description: Собствени пакети на Moderna OS
 Label: Moderna OS
 Origin: Moderna OS
 Suite: stable
 MD5Sum:
- 39d3aaf1402652b5fce75182be62ae2e             6942 Packages
- 308e01843a49444284a1700b0505074a             3198 Packages.gz
- 03b0fe487bcbe0751b4f24bc7d56503a              189 Release
+ 66f850206384e43f23560d9cecb5179b             6942 Packages
+ 54ad7cd18d0cb8c388458d659cb300f6             3183 Packages.gz
 SHA1:
- 2c898951fcfdbac62aab52dfc01d15d4579a7850             6942 Packages
- 0ea3bc3976e459ac312a1c11d93485d49a48b092             3198 Packages.gz
- f5cbc09b8361a7bf599b3f0a06909b144e2ade0b              189 Release
+ 8c50d8e50dbcaf4685645429a51a375344e55d16             6942 Packages
+ 962faa2827596b20b1cd046dd3f8bfb9b8925ce7             3183 Packages.gz
 SHA256:
- f2497e3fb2b21882a6199437756248aa9ec53350e093c71a5d60aa49dda9ecf6             6942 Packages
- 86a837fc1506c4b6233b2a262d738cc31ee06bd3f9c189573490881363857864             3198 Packages.gz
- a8b4ecea5c16336fb368eda13e69804a4425bd82252417372aa8faa6b79cc182              189 Release
+ 242b092055bcf17f87950a1c162e1a7f65f8ff50ceb4f3fcc524b78015ee6725             6942 Packages
+ 70ada53c631c54e7a25dd66b0ab4ee0a07c1a8a5330c3622b8d504cde464d8c0             3183 Packages.gz
 SHA512:
- e53c8776b96779cc274b1845fbc4e30a5b91b32aa8ab48295d295968178985b3fbf3f372e2b3ac8d5262794dfa12a827905754d0d2a5fe79127e876812a0ca3b             6942 Packages
- 7759959f4669a61f4362d482195c4e836d728a2c0d93186de014ec659554ab464f09df925bb8c0c5fdbb1e71958446b1b4a86b8f7e963bdce8553175c7f2eb4f             3198 Packages.gz
- 5ea9ea3da3812749a13cd02f699d3081e4790211cbe36c2a60112aaab31e10428bb01cf1d1b6a393667b6b9bd33117612b3d4aa3a25122f1fccce02e74b9e7af              189 Release
+ 275fbd65538a2ff60fe8efa93fd52e6f01e0297708716eab7f2534e298a1a2223786e7db140952c34c60b1fe02276067711579aa5d448a8556a4ee50f47f13c8             6942 Packages
+ 6abf281c1877a0fec5ce17b1bf151534268d94fbb364288256f0492df7b872eb58d06614a8e087bfa5ade131c1d3bf7341daf97a9c8062dc2706a95ab0f06dfa             3183 Packages.gz
