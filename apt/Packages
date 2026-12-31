@@ -37,23 +37,23 @@ Description: анимация при зареждане, тих старт и GR
  quiet boot and GRUB settings for Debian, with undo.
 
 Package: drv-marka
-Version: 0.6.1
-Architecture: all
-Maintainer: Nikolay Gurzov <351854558+nikogurzov@users.noreply.github.com>
-Installed-Size: 116
-Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-4.0, pciutils, kmod, pkexec | policykit-1
-Recommends: isenkram-cli
-Conflicts: draiveri
-Replaces: draiveri
-Provides: draiveri
-Filename: ./drv-marka_0.6.1_all.deb
-Size: 27208
-MD5sum: 3bccba5080a35659919e262e78ac949b
-SHA1: a19f437cbf7ce2aec28b6b0eb86cce56715a042a
-SHA256: b1da73da6e3eafedc6cb30629ef54608250840198522932760ed2b12e2d8f1ab
+Version: 0.6.2
 Section: admin
 Priority: optional
+Architecture: all
+Installed-Size: 120
+Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-4.0, pciutils, kmod, pkexec | policykit-1
+Recommends: isenkram-cli
+Provides: draiveri
+Conflicts: draiveri
+Replaces: draiveri
+Maintainer: Nikolay Gurzov <351854558+nikogurzov@users.noreply.github.com>
 Homepage: https://github.com/nikogurzov/drv-marka
+Filename: ./drv-marka_0.6.2_all.deb
+Size: 27540
+MD5sum: 0ff7b95629752537a3185ee6bc9060bd
+SHA1: 457957d36174bc6ec48ebe452b60248e393c8cb1
+SHA256: 24b161012e7ad05d1421aa7d1f9c84635eda04e0853c0ed4c54a8342ee9aae22
 Description: проверка, търсене и инсталиране на драйвери за Debian
  След нова инсталация проверява кои драйвери и кой фърмуер липсват,
  намира правилните пакети за хардуера (modalias, isenkram, nvidia-detect),
@@ -61,15 +61,15 @@ Description: проверка, търсене и инсталиране на д�
  Check, find and install drivers and firmware on Debian, with undo.
 
 Package: moderna-tema
-Version: 1.6
+Version: 1.7
 Architecture: all
 Maintainer: Moderna OS
-Depends: plymouth, initramfs-tools
-Filename: ./moderna-tema_1.6_all.deb
-Size: 88022676
-MD5sum: c02552b408afc4332cce56c3fdbe419f
-SHA1: 6b856f7d3842fd47dd3dd1793228cded3d0551d9
-SHA256: b8a73e8f65e74aca7dfaef0c5ed4b72939b7317e6a8a9b52ad63e5b01a694447
+Depends: plymouth, initramfs-tools, python3
+Filename: ./moderna-tema_1.7_all.deb
+Size: 88030364
+MD5sum: 48365f3b3f9c817afd7cd8b775b68b83
+SHA1: da804bee0b06ace4b1be23a5a7a4eda5b581003d
+SHA256: 556cc8ff22334cd2a76d083a7043590767c714501951c6e5b6c635f412a3813f
 Description: Видът на Moderna OS
 
 Package: power-marka
