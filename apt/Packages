@@ -60,16 +60,33 @@ Description: проверка, търсене и инсталиране на д�
  инсталира ги с едно натискане и може да върне всичко както е било.
  Check, find and install drivers and firmware on Debian, with undo.
 
+Package: moderna-rakovodstvo
+Version: 0.1
+Section: doc
+Priority: optional
+Architecture: all
+Depends: xdg-utils
+Recommends: firefox-esr | www-browser, moderna-tema
+Maintainer: Nikolay Gurzov <351854558+nikogurzov@users.noreply.github.com>
+Filename: ./moderna-rakovodstvo_0.1_all.deb
+Size: 526528
+MD5sum: 81fcd6c8903457c445d311dc37f856cc
+SHA1: 96c1540a3b155047bab6e2a7685799184b05cc79
+SHA256: ebbd2b18f0b7ae755575f9c764102670ed9cf866e2efa1f3ecad2bbcfb7936ba
+Description: Moderna OS manual (Bulgarian and English)
+ Ръководство за Moderna OS на български и английски, без интернет.
+
 Package: moderna-tema
-Version: 1.15
+Version: 1.16
 Architecture: all
 Maintainer: Moderna OS
 Depends: plymouth, initramfs-tools, python3, python3-pyside6.qtwidgets, xdg-user-dirs, libglib2.0-bin
-Filename: ./moderna-tema_1.15_all.deb
-Size: 96882464
-MD5sum: d62d6053f439db40452f93577a8c6bb1
-SHA1: bf5e4bcbe6a745922fb8447fd13322c1660d1561
-SHA256: 30aad0a14251c0d0845761dfaabc96d5338746701eebd00005512adf8bd65a18
+Recommends: moderna-rakovodstvo, drv-marka, boot-marka, printer-ng, tuba-ng, amp-ng
+Filename: ./moderna-tema_1.16_all.deb
+Size: 96954140
+MD5sum: 5ec611e6ec02a688e7f517f05b34dd88
+SHA1: 20a5fa839181c5bd7e70ef5c2148a38186e3737f
+SHA256: 7e9bf9a4a1a7994e9d603ce2cb16586e0245641cd2d5f7d0dc342f949e149d04
 Description: Видът на Moderna OS
 
 Package: power-marka
@@ -110,18 +127,22 @@ SHA256: 3bca3944b9218a95eea48f7134786290a8b4d79eebb03500dc67a3f8e2b5c1cb
 Description: Печат с едно пускане на файл (SimNet)
 
 Package: snapshut-ng
-Version: 0.1
-Architecture: all
-Maintainer: Moderna OS
-Depends: timeshift
-Filename: ./snapshut-ng_0.1_all.deb
-Size: 1836
-MD5sum: a261d6a921aff11c687926a8aba4006a
-SHA1: ac13fbacaf9f880892e8bdfe77bea096aecd20de
-SHA256: f981b980cd23772e5372d943aa0d216a51ef450ed0871c8c93446e4cd06d1140
+Version: 0.2
 Section: admin
 Priority: optional
-Description: Снимка на системата преди обновяване
+Architecture: all
+Depends: timeshift
+Conflicts: snimka-ng
+Replaces: snimka-ng
+Maintainer: Moderna OS
+Filename: ./snapshut-ng_0.2_all.deb
+Size: 2352
+MD5sum: 5f0ea6fa74863e73bd4deaf91d494820
+SHA1: 288d63959b74b71452a3d8ed97b2917f37de7a4f
+SHA256: 9b4728cfdcde297c412c04add85d5c47274831a52e24c03993d261a7b2645fcd
+Description: System snapshot before updates (снимка преди обновяване)
+ Takes a timeshift snapshot before apt changes packages; keeps the last 3.
+ .
  Прави снимка с timeshift преди apt да смени пакети; пази последните 3.
 
 Package: svetlo-ng
@@ -162,18 +183,21 @@ Description: търсачка и плеър за музика от YouTube, са
  YouTube audio-only search and player, with optional browser-based login.
 
 Package: windows-ng
-Version: 0.1
-Architecture: all
-Maintainer: Moderna OS
-Depends: flatpak, kdialog, konsole
-Filename: ./windows-ng_0.1_all.deb
-Size: 2976
-MD5sum: c5c3632e26fae59e8b293d9aa2144c29
-SHA1: 3b6c9281248bc8429c5e4a1d51f5ba88c0520ab5
-SHA256: 1d7aedaeb645198d2e1ebb4f28c84f7986243151e7c2354e3ed3f504c8429f13
+Version: 0.2
 Section: utils
 Priority: optional
-Description: Windows приложения в Moderna OS
+Architecture: all
+Depends: flatpak, kdialog, konsole
+Maintainer: Moderna OS
+Filename: ./windows-ng_0.2_all.deb
+Size: 3776
+MD5sum: 98958f25815132d053c620855ac982c2
+SHA1: 0b9fbb570df5f4da280cb9fb6da6997232de4ba9
+SHA256: b92c834ceab6f4d5df6d97b38e3796baa9c15512b7e81a4b9598b4dc0041cba4
+Description: Windows apps in Moderna OS (Windows приложения)
+ Explains, checks the computer and installs Bottles on request.
+ Right-click action for .exe and .msi.
+ .
  Обяснение, проверка на компютъра и инсталиране на Bottles при поискване.
  Десен бутон върху .exe и .msi.
 
