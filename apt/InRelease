@@ -3,27 +3,27 @@ Hash: SHA512
 
 Architectures: amd64
 Codename: moderna
-Date: Fri, 01 Jan 2027 12:49:20 +0000
+Date: Fri, 01 Jan 2027 13:12:00 +0000
 Description: Собствени пакети на Moderna OS
 Label: Moderna OS
 Origin: Moderna OS
 Suite: stable
 MD5Sum:
- 8e1764f56be0e7b27a7c26d7d828765e             7871 Packages
- cecd3b85dc3fd10fc29c790ae3ff0a4c             3538 Packages.gz
+ 6ec9e4dd61bcb00bedf31ce303448adf             7873 Packages
+ 2ab5691cdc626650a162821c4e87802c             3541 Packages.gz
 SHA1:
- 32e20bd16c0b43ce56e0353cbb93270b1f3453a8             7871 Packages
- 2d6350fa6abd6e8a818a6a406c9f69f92b92a2ef             3538 Packages.gz
+ da604faa045fa71e180b5910f2c1e33f5d6736b6             7873 Packages
+ 650dc8b4a653e7bd677cc3437d205ec447fe11b2             3541 Packages.gz
 SHA256:
- eac4797de50ee9832950825eef664249900273523532bbf8d9550fa9001db503             7871 Packages
- 130bdac9396c1ab5ff675fd03ec2d699e0c53cdadf2153655037be996d8f4e98             3538 Packages.gz
+ fc44e8d8d9cd8e47355467333c90fa5d52373fc10fa3bdce16da140bc7cdbc88             7873 Packages
+ 2545237d887eb0d6d72f00f0abe17324fd6198094e628f3a35b3a4238f132014             3541 Packages.gz
 SHA512:
- 3db4785f1c7942f2b7117519865ad916925d3d32950c40df10e5400f2338e52875ac3f06a382273a27a2ddc4354375545147813fb2fcf675a5ee6f7e02a72197             7871 Packages
- e805f8f9dd66537b13907f6e2e4fc67cfa8842f797d0370e6c3420acb1af10da25271fc41d72a432b800a5cd88d98a085fa2ad90eb2690e4915aa2e24e80482e             3538 Packages.gz
+ 32ab58c06dd086bbe1ab2ff6973275e0a78fb1705c487b04cadfee37d3d45b4a2bcc980b1e9181e61abb37077a3ca88b8dc774dc93fe3bb9838cf9fe46271289             7873 Packages
+ 6eb456c8ecf2366c562edbb818cf6a802c2539d90963a22daf7dc83e94caa332708483af30817f498529a4aba6728a63fc211e1c93c4af242ed4b26355cd6bcd             3541 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQo1kRwadOaloIDPHGLGnOdWIH63gUCazeg0AAKCRCLGnOdWIH6
-3h+OAQDKBfNttvyzs/eONaVh5y8lZuREIYiH7HiNDCGnaEwJBwEAkDCoIbvkXr30
-rThnqtYFZAR2XAg5pErNeQTpE5+4wAY=
-=Lg0T
+iHUEARYKAB0WIQQo1kRwadOaloIDPHGLGnOdWIH63gUCazemIAAKCRCLGnOdWIH6
+3hsiAQDW63hCrTXBES2GGObimwxh44Jt90BX4h/AxgeTn4R3+AD/Tjmr3ud9XLJo
+xnzbiQaCExeVtSo76gllHTI9VBZwfgw=
+=hy4G
 -----END PGP SIGNATURE-----
