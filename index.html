@@ -1,159 +1,69 @@
-<!doctype html>
-<html lang="bg">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Moderna OS – свободна българска операционна система</title>
-<meta name="description" content="Свободна и безплатна българска операционна система (Linux), с отворен код. Без лиценз, без шпиониране. Пробваш я от флашка.">
-<meta property="og:title" content="Moderna OS – свободна българска операционна система">
-<meta property="og:image" content="img/puskane.jpg">
-<link rel="icon" href="img/logo.png">
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse 1200px 700px at 50% -10%,#101b3a,#050712 60%);color:#dbe4f7;font:17px/1.7 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-main{max-width:880px;margin:0 auto;padding:0 22px 70px}
-header{display:flex;align-items:center;justify-content:center;gap:36px;padding:64px 20px 16px;text-align:left}
-header .tekst{max-width:560px}
-header .logo-obvivka{position:relative;flex-shrink:0}
-header .logo-obvivka::before{content:"";position:absolute;inset:-18px;background:radial-gradient(circle,rgba(143,194,255,.35),transparent 70%);filter:blur(6px);z-index:0}
-header img{position:relative;width:128px;height:128px;display:block;z-index:1}
-h1{font-size:2.6rem;margin:.3em 0 .15em;letter-spacing:.01em;font-weight:800;background:linear-gradient(90deg,#fff,#aecbff);-webkit-background-clip:text;background-clip:text;color:transparent}
-header p{margin:.5em 0;color:#aab9dd;font-size:1.05rem}
-@media(max-width:640px){header{flex-direction:column;text-align:center;padding-top:48px}header p{font-size:1rem}}
-.butoni{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
-@media(max-width:640px){.butoni{justify-content:center}}
-.buton{display:inline-block;padding:13px 30px;border-radius:40px;background:linear-gradient(135deg,#2a86e8,#1b5fc0);color:#fff;text-decoration:none;font-weight:700;letter-spacing:.01em;box-shadow:0 8px 24px -8px rgba(40,120,230,.6);transition:transform .15s ease,box-shadow .15s ease}
-.buton:hover{transform:translateY(-2px);box-shadow:0 12px 28px -8px rgba(40,120,230,.75)}
-.buton.vtori{background:rgba(255,255,255,.06);box-shadow:none;border:1px solid rgba(255,255,255,.14)}
-.buton.vtori:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
-h2{margin-top:2.6em;font-size:1.45rem;color:#8fc2ff;font-weight:700;letter-spacing:.01em}
-.badges{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0 8px}
-.badge{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:30px;padding:8px 16px;font-size:.88rem;color:#c3d2f2}
-.karti{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
-@media(max-width:640px){.karti{grid-template-columns:1fr}}
-.karta{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:20px 22px;transition:transform .15s ease,border-color .15s ease}
-.karta:hover{transform:translateY(-3px);border-color:rgba(143,194,255,.35)}
-.karta .znak{font-size:1.5rem;display:block;margin-bottom:8px}
-.karta b{color:#fff}
-.vazhno{background:rgba(255,214,90,.05);border:1px solid rgba(255,214,90,.18);border-radius:16px;padding:22px 26px;margin:18px 0}
-.vazhno h2{margin-top:0}
-.vazhno li::marker{color:#ffd65a}
-figure{margin:24px 0}
-figure img{width:100%;display:block;border-radius:14px;border:1px solid rgba(255,255,255,.1);box-shadow:0 20px 50px -24px rgba(0,0,0,.7)}
-figcaption{text-align:center;color:#7f8fb6;font-size:.9rem;padding-top:8px}
-h3{margin:.2em 0 .35em;color:#fff;font-size:1.15rem}
-.red{display:grid;grid-template-columns:300px 1fr;gap:30px;align-items:center;margin:38px 0;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:18px;padding:22px}
-.red img{width:100%;border-radius:12px}
-@media(max-width:640px){.red{grid-template-columns:1fr}}
-ul,ol{padding-left:1.3em}
-li{margin:.3em 0}
-li::marker{color:#ffd65a;font-weight:700}
-code{background:rgba(255,255,255,.06);padding:2px 7px;border-radius:6px;font-size:.9em}
-hr{border:none;border-top:1px solid rgba(255,255,255,.1);margin:3em 0}
-footer{max-width:680px;margin:0 auto;text-align:center;color:#8192b6;font-size:.92rem;padding:10px 22px 40px;line-height:1.75}
-footer .podpis{margin-top:1.4em;font-size:.85rem;color:#687aa3}
-footer a{color:#8fc2ff;text-decoration:none}
-footer a:hover{text-decoration:underline}
-</style>
-</head>
-<body>
-<header>
-<div class="tekst">
-<h1>Moderna OS</h1>
-<p><b>Свободна операционна система</b> — с отворен код, без лиценз за плащане, без чужди очи върху теб. Българска, за дома и офиса. Пускаш я от флашка, разглеждаш я, а ако ти хареса, я инсталираш. Стъпва на Debian (Linux) с KDE Plasma.</p>
-<div class="butoni">
-<a class="buton" href="#svalyane">Сваляне</a>
-<a class="buton vtori" href="https://github.com/moderna-os">Отвореният код</a>
-</div>
-</div>
-<div class="logo-obvivka"><img src="img/logo.png" alt="Знакът на Moderna OS"></div>
-</header>
-<main>
-
-<div class="badges">
-<span class="badge">Безплатна, завинаги</span>
-<span class="badge">Отворен код</span>
-<span class="badge">Без следене</span>
-<span class="badge">На български</span>
-</div>
-
-<h2>Защо свободна</h2>
-<div class="karti">
-<div class="karta"><span class="znak">🔍</span><b>Виждаш какво има вътре</b><br>Кодът е отворен, никой не го крие от теб.</div>
-<div class="karta"><span class="znak">💳</span><b>Без лицензи за плащане</b><br>И без изтичащ пробен период.</div>
-<div class="karta"><span class="znak">🛡️</span><b>Без следене и реклами</b><br>Нищо вградено в системата, което те наблюдава.</div>
-<div class="karta"><span class="znak">🔓</span><b>Твоя е</b><br>Поправяш, пренасяш и даваш на друг свободно.</div>
-</div>
-
-<h2>Разходка из системата</h2>
-<section class="red"><img src="img/buton-grafit.png" alt="Бутонът „Старт“ — графит и неонова спирала" loading="lazy"><div><h3>Знакът вместо „Старт“</h3><p>Спиралата и звездата са знакът на Moderna — графитено стъкло, неонов отблясък, кристални фасети по ръба. Когато посочиш бутона с мишката, знакът леко се полюшва.</p></div></section>
-<section class="red"><img src="img/igri-ng.png" alt="Игри-НГ — избор на пакети за геймъри" loading="lazy"><div><h3>Готови за игри</h3><p>Игри-НГ пита какво да инсталира: Steam, GameMode, MangoHud, Lutris и други — поотделно или целия пакет наведнъж.</p></div></section>
-<section class="red"><img src="img/menu-blizo.jpg" alt="Менюто с програмите" loading="lazy"><div><h3>Подредено меню</h3><p>Програмите са по раздели: интернет, офис, графика, мултимедия, система. Вляво са най-ползваните, под тях са изключването и рестартът. Започни да пишеш и търсенето долу намира програмата.</p></div></section>
-<section class="red"><img src="img/vreme-blizo.jpg" alt="Търсене на град" loading="lazy"><div><h3>Времето за твоя град</h3><p>Напиши града, натисни лупата и избери от списъка. Прогнозата показва сегашната температура, вятъра, влажността и следващите четири дни. За да смениш града, щракни върху името му.</p></div></section>
-<figure><img src="img/puskane.jpg" alt="Картината при пускане" loading="lazy"><figcaption>Докато зарежда: прах, комети и планети се навиват в спирала</figcaption></figure>
-<figure><img src="img/zaklyuchen.jpg" alt="Заключеният екран" loading="lazy"><figcaption>Заключеният екран</figcaption></figure>
-<p>Ако екранът се заключи, докато пробваш от флашката, паролата е <b>live</b>.</p>
-
-<h2>Какво има вътре</h2>
-<ul>
-<li>Всичко на български и кирилица с Alt+Shift.</li>
-<li>Офис пакет, браузър Firefox, поща, облак Nextcloud, принтиране и сканиране.</li>
-<li>Видео и музика тръгват веднага, кодеците са вградени.</li>
-<li>Защитна стена и антивирус.</li>
-<li>Времето за твоя град на работния плот.</li>
-<li>Наши програми: Игри-НГ (избор на пакети за геймъри), camera-ng (гледане на IP камери) и optimize-ng (настройка според компютъра) — всички пробни.</li>
-<li>Наш вид: знакът вместо бутон „Старт“, теми (тъмна и светла), тапети и звуци при вход и изход.</li>
-</ul>
-
-<h2>Предстои в следващото издание</h2>
-<ul>
-<li><b>Туба</b> – търсиш и слушаш музика от YouTube, само звук, без реклами.</li>
-<li><b>amp-ng</b> – ретро музикален плейър.</li>
-<li><b>drv-marka</b> – проверка и инсталиране на драйвери за компютъра.</li>
-</ul>
-<p>Работим по ново издание — тези програми ще влязат в него.</p>
-
-<h2>Какво ти трябва</h2>
-<ul>
-<li>64-битов процесор, 4 GB памет, 30 GB свободно място на диска.</li>
-<li>Флашка 8 GB или по-голяма.</li>
-</ul>
-
-<h2>Как се пробва</h2>
-<ol>
-<li>Свали файла и провери контролната сума.</li>
-<li>Запиши го на флашка с balenaEtcher или Rufus, или го копирай на флашка с Ventoy.</li>
-<li>Пусни компютъра от флашката. Нищо по диска не се променя, докато не натиснеш „Инсталирай“.</li>
-</ol>
-
-<h2 id="svalyane">Сваляне</h2>
-<p><a class="buton" href="https://archive.org/download/moderna-os/Moderna-OS-KDE.iso">Свали Moderna-OS-KDE.iso (4,3 GB)</a></p>
-<p><a href="https://archive.org/details/moderna-os" style="color:#8fc2ff">Страницата в Internet Archive</a></p>
-<p>Контролна сума SHA256:<br><code style="word-break:break-all">f74ec00face69afdfc3b4f706bbff09a8bffb960254ecf35626d59863ec3c5bf</code></p>
-
-<h2>Отворен код</h2>
-<p>Тази страница и всичко, с което се сглобява образът, са отворени в GitHub — виж, провери, предложи промяна:</p>
-<ul>
-<li><a href="https://github.com/moderna-os/moderna-os">moderna-os/moderna-os</a> — тази страница.</li>
-<li><a href="https://github.com/moderna-os/build">moderna-os/build</a> — скриптовете и настройките, с които се прави образът.</li>
-</ul>
-
-<div class="vazhno">
-<h2>Добре е да знаеш</h2>
-<ul>
-<li>Ранно издание, без гаранция. Преди инсталиране си направи копие на файловете: инсталаторът може да изтрие целия диск.</li>
-<li>За удобство след инсталиране системата не пита за парола при обновяване и инсталиране на програми от графичните прозорци. Това значи, че и всяка пусната от теб програма може да инсталира без питане.</li>
-<li>Шрифтовете на Microsoft (с приет автоматично лиценз), поддръжката за DVD и JamesDSP се свалят сами след инсталиране, когато има интернет.</li>
-<li>Съдържа програми и теми от трети страни под техните собствени лицензи. Не е официален продукт на Debian.</li>
-</ul>
-</div>
-
-</main>
-<footer>
-<hr style="max-width:680px;margin:0 auto 2.4em">
-<p>Moderna OS не пренаписва Debian — само му слага друго лице: нов изглед, друг избор от готови програми, малко свои джаджи отгоре. Самата система отдолу, цялата тежка работа и годините стабилност са дело на хората зад Debian и всичко, което е вградено в него. Направихме го, защото ни се стори хубава идея — с признателност към всички, които пишат и поддържат свободния софтуер, на който стъпваме.</p>
-<p class="podpis">Moderna OS · ранно издание · не е официален продукт на Debian</p>
-</footer>
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="bg"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090d1d"><title>Moderna OS – българска операционна система</title><meta name="description" content="Безплатна българска операционна система за дома, училището и офиса. Пробваш я от флашка, без да променяш компютъра си.">
+<meta property="og:type" content="website"><meta property="og:title" content="Moderna OS – българска операционна система"><meta property="og:description" content="Безплатна българска операционна система за дома, училището и офиса. Пробваш я от флашка, без да променяш компютъра си."><meta property="og:image" content="https://moderna-os.github.io/moderna-os/img/spodeli-bg.jpg">
+<link rel="alternate" hreflang="bg" href="index.html"><link rel="alternate" hreflang="en" href="en.html"><link rel="icon" href="img/logo.png"><style>
+:root{--f:#090d1d;--k:#121a35;--t:#eef2fc;--s:#b3bdd8;--r:#28345f;--a:#5fe0df;--p:#ffb48a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--f);color:var(--t);font:18px/1.6 Inter,"Segoe UI","Noto Sans",sans-serif;overflow-x:hidden}
+a{color:var(--a)}:focus-visible{outline:3px solid var(--a);outline-offset:3px;border-radius:8px}img{max-width:100%;height:auto;display:block}
+.sh{max-width:1180px;margin:0 auto;padding:0 24px;position:relative}
+.gl{position:relative;min-height:min(100svh,860px);display:flex;flex-direction:column;overflow:hidden}
+#nebe{position:absolute;inset:0;width:100%;height:100%}
+.gore{display:flex;align-items:center;gap:24px;padding-top:20px;padding-bottom:20px;width:100%}.gore b{display:flex;align-items:center;gap:10px;margin-right:auto;font-size:1.15rem}.gore img{width:40px;height:40px}.gore a{color:var(--t);text-decoration:none}.gore a:hover{color:var(--a)}
+.dumi{margin:auto;width:100%;padding-top:30px;padding-bottom:70px}h1{font-size:clamp(2.7rem,7vw,5.6rem);line-height:1.02;letter-spacing:-.035em;font-weight:800;margin:0 0 24px;max-width:10.5ch;text-wrap:balance}.dumi p{max-width:46ch;margin:0 0 32px;color:var(--s);font-size:1.2rem}
+.red{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.bt{display:inline-block;padding:16px 32px;border-radius:999px;background:var(--a);color:#06202a;font-weight:800;font-size:1.08rem;text-decoration:none;transition:transform .15s,background .15s}.bt:hover{background:#9af1ec;transform:translateY(-2px)}.bt:active{transform:none}.bt.v{background:rgba(9,13,29,.5);color:var(--t);box-shadow:inset 0 0 0 1.5px var(--s)}.bt.v:hover{box-shadow:inset 0 0 0 1.5px var(--a);color:var(--a)}small{color:var(--s);font-size:.95rem}
+h2{font-size:clamp(1.9rem,4vw,3rem);line-height:1.1;letter-spacing:-.025em;margin:120px 0 16px;text-wrap:balance}h3{font-size:1.5rem;line-height:1.2;margin:0 0 10px}.pod{color:var(--s);margin:0 0 26px}
+.plot{position:relative;border-radius:18px;overflow:hidden;border:1px solid #4a5a94;touch-action:pan-y;user-select:none;-webkit-user-select:none}.plot>img{width:100%}
+.hs{position:absolute;border:0;padding:0;background:none;border-radius:10px;cursor:pointer}.hs:hover{background:rgba(255,255,255,.16);box-shadow:0 0 0 1px rgba(255,255,255,.4)}.hs.sv{box-shadow:0 0 0 2px var(--p)}
+.pr{position:absolute;border-radius:1.2%;cursor:grab;touch-action:none;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55));animation:otv .22s cubic-bezier(.2,.9,.3,1)}.pr:active{cursor:grabbing}.pr img{width:100%;pointer-events:none;border-radius:8px}.pr button{position:absolute;top:0;right:0;width:max(34px,6%);height:max(30px,6%);border:0;background:none;cursor:pointer;color:transparent;font-size:0}.pr button:hover{background:rgba(255,90,90,.35)}
+@keyframes otv{from{opacity:0;transform:scale(.9)}}
+.chip{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 20px}.chip button{font:600 1rem Inter,"Noto Sans",sans-serif;color:var(--t);background:var(--k);border:1px solid var(--r);border-radius:999px;padding:11px 20px;cursor:pointer}.chip button:hover{border-color:var(--a);color:var(--a)}.chip button:last-child{background:none}
+.muz{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:120px}.muz article{border-radius:24px;padding:36px 36px 0;overflow:hidden;height:600px;display:flex;flex-direction:column}.muz h2{margin:0 0 12px;font-size:clamp(1.7rem,3vw,2.4rem)}.muz p{margin:0 0 28px}.tb{background:#f7a47c;color:#2b0f22}.am{background:#4f37b8;color:#fff}.muz img{width:min(330px,88%);margin:0 auto;border-radius:12px;box-shadow:0 24px 50px rgba(10,5,40,.5);transition:transform .35s}.muz article:hover img{transform:translateY(-12px)}
+.dv{display:grid;grid-template-columns:5fr 3fr;gap:44px;align-items:center;margin:34px 0 60px}.dv:nth-of-type(even){grid-template-columns:3fr 5fr}.dv:nth-of-type(even) img{order:2}.dv p{margin:0;color:var(--s)}.sn{border-radius:14px;border:1px solid var(--r)}
+dl{display:grid;grid-template-columns:minmax(190px,1fr) 3fr;margin:26px 0 0;border-top:1px solid var(--r)}dt,dd{margin:0;padding:15px 0;border-bottom:1px solid var(--r)}dt{font-weight:700;padding-right:20px}dd{color:var(--s)}
+.nb{color:var(--s);margin-top:20px;max-width:72ch}ol,ul{padding-left:1.3em;max-width:74ch}li{margin:12px 0}ol{font-size:1.1rem}ol li::marker{color:var(--p);font-weight:800}
+.vn{background:var(--k);border:1px solid #d9b04a;border-radius:18px;padding:10px 32px 18px;margin-top:90px}.vn h2{margin:20px 0 6px;font-size:1.55rem}
+.kr{margin-top:120px;background:linear-gradient(rgba(9,13,29,.62),rgba(9,13,29,.78)),url(img/bor.webp) center/cover;padding:110px 0 100px}.kr h2{margin:0 0 30px;font-size:clamp(2.2rem,6vw,4.4rem);max-width:14ch}.kr p{margin:26px 0 0}
+code{font:.84em "Noto Sans Mono",Consolas,monospace;background:rgba(18,26,53,.9);border:1px solid var(--r);border-radius:6px;padding:2px 7px;overflow-wrap:anywhere}kbd{font:.86em Inter,sans-serif;border:1px solid var(--s);border-bottom-width:2px;border-radius:6px;padding:0 7px}
+footer{border-top:1px solid var(--r);margin-top:90px;padding:28px 0 48px;color:var(--s);font-size:.95rem}footer p{max-width:76ch}
+@media(max-width:800px){.muz{grid-template-columns:1fr;margin-top:80px}.muz article{height:520px;padding:28px 24px 0}.dv,.dv:nth-of-type(even){grid-template-columns:1fr;gap:16px}.dv:nth-of-type(even) img{order:0}h2{margin-top:84px}dl{grid-template-columns:1fr}dt{border:0;padding-bottom:0}dd{padding-top:2px}.gore{gap:16px;font-size:.95rem}.vn{padding:6px 20px 12px}.kr{margin-top:84px;padding:80px 0}.chip button{padding:10px 15px}.dumi{margin-bottom:0;padding-bottom:44px}.gl{min-height:max(100svh,760px)}h1{font-size:clamp(2.5rem,11.5vw,3.6rem)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style></head><body>
+<div class="gl"><canvas id="nebe" aria-hidden="true"></canvas><header class="sh gore"><b><img src="img/logo.png" alt="">Moderna OS</b><a href="rakovodstvo/bg.html">Ръководство</a><a href="en.html" lang="en">English</a></header>
+<div class="sh dumi"><h1>Компютърът ти може и по-красиво</h1><p>Moderna OS е безплатна българска операционна система. Пускаш я от флашка, разглеждаш и нищо по компютъра не се променя. Хареса ли ти, остава.</p><div class="red"><a class="bt" href="#svalyane">Свали</a><a class="bt v" href="#pipni">Пипни я тук</a></div></div></div>
+<main><div class="sh"><h2 id="pipni" style="margin-top:70px">Пипни я, преди да я свалиш</h2><p class="pod">Натисни икона или бутон. Хвани прозорец и го премести.</p>
+<div class="chip"><button type="button" data-o="kompyutar">Моят компютър</button><button type="button" data-o="discover">Програми</button><button type="button" data-o="faylove">Файлове</button><button type="button" data-o="tuba">Туба-М</button><button type="button" data-o="amp">Amp-ng</button><button type="button" data-o="pechat">Печат</button><button type="button" data-o="kamera">Камера</button><button type="button" data-o="nishto">Разчисти плота</button></div><div class="plot" id="plot" data-z="Затвори" data-w='{"kompyutar": {"n": "Моят компютър", "f": "rakovodstvo/snimki/bg-kompyutar.webp", "w": 56, "x": 20, "y": 10, "h": 0.5709534368070953}, "discover": {"n": "Програми", "f": "rakovodstvo/snimki/bg-discover.webp", "w": 52, "x": 24, "y": 4, "h": 0.7857142857142857}, "faylove": {"n": "Файлове", "f": "rakovodstvo/snimki/bg-faylove.webp", "w": 46, "x": 30, "y": 10, "h": 0.7545931758530183}, "tuba": {"n": "Туба-М", "f": "rakovodstvo/snimki/bg-tuba.webp", "w": 28, "x": 52, "y": 8, "h": 1.4610389610389611}, "amp": {"n": "Amp-ng", "f": "rakovodstvo/snimki/bg-amp.webp", "w": 28, "x": 26, "y": 6, "h": 1.5009980039920159}, "pechat": {"n": "Печат", "f": "rakovodstvo/snimki/bg-pechat.webp", "w": 32, "x": 40, "y": 6, "h": 1.1654804270462633}, "kamera": {"n": "Камера", "f": "rakovodstvo/snimki/bg-kamera.webp", "w": 54, "x": 26, "y": 10, "h": 0.6736526946107785}, "menyu": {"n": "Меню", "f": "img/menyu-bg.webp", "w": 22.291666666666668, "x": 0.5555555555555556, "b": 7.1604938271604945, "h": 1.320872274143302}}'><img class="" src="rakovodstvo/snimki/bg-plot.webp" width="1200" height="675" alt="Работният плот на Moderna OS"><button type="button" class="hs sv" data-o="kompyutar" aria-label="Отвори: Моят компютър" style="left:0.42%;top:0.99%;width:6.81%;height:10.62%"></button><button type="button" class="hs" data-o="discover" aria-label="Отвори: Програми" style="left:0.97%;top:16.54%;width:5.69%;height:10.62%"></button><button type="button" class="hs" data-o="menyu" aria-label="Отвори: Меню" style="left:0.56%;top:94.44%;width:4.44%;height:4.44%"></button><button type="button" class="hs" data-o="faylove" aria-label="Отвори: Файлове" style="left:12.08%;top:94.94%;width:1.81%;height:3.46%"></button><a class="hs" href="rakovodstvo/bg.html" aria-label="Ръководство" style="left:0.97%;top:31.85%;width:5.69%;height:10.86%"></a></div>
+<div class="muz"><article class="tb"><h2>Пускаш музика и забравяш за нея</h2><p>Туба-М намира песента в YouTube и пуска само звука.</p><img class="" src="rakovodstvo/snimki/bg-tuba.webp" width="462" height="675" alt="Tuba-M" loading=lazy></article><article class="am"><h2>Помниш ли го?</h2><p>Amp-ng е ретро плейър с еквалайзер, плейлист и интернет радио. За музиката, която си е твоя.</p><img class="" src="rakovodstvo/snimki/bg-amp.webp" width="501" height="752" alt="Amp-ng" loading=lazy></article></div>
+<h2>Познато от първия ден</h2><div><div class="dv"><img class="sn" src="rakovodstvo/snimki/bg-prozorci.webp" width="1200" height="675" alt="Всички прозорци наведнъж" loading=lazy><div><h3>Всички прозорци наведнъж</h3><p>Мишката в горния ляв ъгъл или <kbd>Win</kbd>+<kbd>Z</kbd>, и виждаш всичко отворено.</p></div></div><div class="dv"><img class="sn" src="rakovodstvo/snimki/bg-discover.webp" width="938" height="737" alt="Програмите на едно място" loading=lazy><div><h3>Програмите на едно място</h3><p>Търсиш, слагаш, махаш и обновяваш от един прозорец. Оттам идват и новите неща от Moderna.</p></div></div></div>
+<h2>Какво има вътре</h2><dl><dt>Офис</dt><dd>LibreOffice и ONLYOFFICE. Отварят .docx, .xlsx и .pptx.</dd><dt>Интернет и поща</dt><dd>Firefox и Thunderbird, с български превод.</dd><dt>Музика и видео</dt><dd>Кодеците са вградени, файловете тръгват веднага.</dd><dt>Печат и скенер</dt><dd>Много принтери се намират сами.</dd><dt>Защита</dt><dd>Защитна стена, включена от началото, и антивирусна проверка.</dd></dl>
+<h2>Наши програми</h2><dl><dt>Драйвери</dt><dd>проверява компютъра и слага каквото липсва</dd><dt>Печат</dt><dd>пускаш файла в прозореца и печаташ</dd><dt>Захранване и Зареждане</dt><dd>кога заспива и какво се вижда при пускане</dd><dt>Туба-М</dt><dd>музика от YouTube, само звук</dd><dt>Amp-ng</dt><dd>плейър за твоята музика и интернет радио</dd><dt>Камера</dt><dd>охранителни IP камери, без облак</dd><dt>Игри-НГ</dt><dd>Steam, Lutris и други наведнъж</dd><dt>Скрийнсейвър</dt><dd>космос, твои снимки или сняг, с ПИН по избор</dd></dl><p class="nb">Част от тях още не са в образа за сваляне и се добавят след инсталиране; <a href="rakovodstvo/bg.html#nashite">ръководството показва как</a>. Снимките тук са от последната версия, затова първо обнови системата.</p>
+<h2>Как се пробва</h2><ol><li><b>Свали файла</b> и провери контролната сума по-долу.</li><li><b>Запиши го на флашка</b> от поне 8 GB, с balenaEtcher или Rufus. С Ventoy само го копираш.</li><li><b>Пусни компютъра от флашката.</b> Дискът не се пипа, докато сам не започнеш инсталиране. Ако екранът се заключи, паролата е <code>live</code>.</li></ol><p class="nb"><b>Нужно е:</b> 64-битов процесор, 4 GB памет и 30 GB място на диска.</p>
+<section class="vn"><h2>Прочети, преди да инсталираш</h2><ul><li><b>Ранно издание, без гаранция.</b> Инсталаторът може да изтрие целия диск. Първо копирай файловете си на друго място.</li><li><b>В прозорците не се иска парола.</b> Първият потребител слага програми и сменя настройки, без да я въвежда. Значи и всяка програма, която пуснеш, може да промени системата без въпрос.</li><li><b>Не всяка програма за Windows тръгва.</b> Ако работата ти зависи от такава, пробвай я първо.</li><li>След инсталиране, щом има интернет, сами се свалят шрифтовете на Microsoft (с автоматично приет лиценз), поддръжката за DVD и JamesDSP.</li><li>Има програми и теми от други автори, под техните лицензи.</li></ul></section></div>
+<section class="kr" id="svalyane"><div class="sh"><h2>Една флашка те дели от нея</h2><div class="red"><a class="bt" href="https://archive.org/download/moderna-os/Moderna-OS-KDE.iso">Свали Moderna-OS-KDE.iso</a><small>4,3 GB, за 64-битов компютър</small></div><p>Контролна сума SHA-256:<br><code>f74ec00face69afdfc3b4f706bbff09a8bffb960254ecf35626d59863ec3c5bf</code></p><p><a href="https://archive.org/details/moderna-os">Страницата в Internet Archive</a></p></div></section>
+<div class="sh"><h2>Отворен код</h2><p>Виж как е направена, провери я или предложи промяна:</p><ul><li><a href="https://github.com/moderna-os/moderna-os">moderna-os/moderna-os</a> – сайтът и пакетите</li><li><a href="https://github.com/moderna-os/build">moderna-os/build</a> – как се сглобява образът</li><li><a href="https://github.com/moderna-os/moderna-os/issues">съобщи за проблем</a></li></ul></div></main>
+<footer><div class="sh"><p>Moderna OS стъпва на Debian и KDE Plasma. Тежката работа отдолу е на хората зад тях и зад свободния софтуер. Благодарим им.</p><p>Moderna OS е независим проект. Не е официален продукт на Debian и няма връзка с Moderna, Inc.</p></div></footer><script>
+(()=>{const c=document.getElementById("nebe"),x=c.getContext("2d"),tiho=matchMedia("(prefers-reduced-motion:reduce)").matches;let w,h,R,cx,cy,mx=0,my=0,vid=true,t0=null,raf=0;
+const rnd=(a,b)=>a+Math.random()*(b-a),cv=["#5fe0df","#8fb4ff","#b08cff","#ffb48a","#ffffff"],N=innerWidth<800?1100:3000,P=[];
+for(let i=0;i<N;i++){const u=Math.pow(Math.random(),.62),ar=i%2*Math.PI;P.push({u,a:ar+u*9.2+(rnd(-.42,.42)+rnd(-.42,.42))*(1.2-u),r:u+rnd(-.022,.022),s:rnd(.5,1.9)*(i%41?1:2.1),c:cv[Math.min(4,Math.floor(u*3.4+rnd(0,1.5)))],d:rnd(0,1.1),da:rnd(1.5,4),f:rnd(0,6.3)})}
+const Z=[...Array(130)].map(()=>[Math.random(),Math.random(),rnd(.4,1.3),rnd(0,6.3)]);
+function razm(){const d=Math.min(devicePixelRatio||1,2);w=c.clientWidth;h=c.clientHeight;c.width=w*d;c.height=h*d;x.setTransform(d,0,0,d,0,0);const m=w<800;R=m?Math.min(w*.5,h*.24):Math.min(w*.285,h*.5);cx=m?w*.5:w*.735;cy=m?h*.3:h*.5}
+function ris(ms){if(t0===null)t0=ms;const t=tiho?9:(ms-t0)/1000;x.clearRect(0,0,w,h);x.globalCompositeOperation="lighter";
+for(const z of Z){x.globalAlpha=.3+.25*Math.sin(t*1.3+z[3]);x.fillStyle="#cfdcff";x.fillRect(z[0]*w,z[1]*h,z[2],z[2])}
+const g=x.createRadialGradient(cx+mx*8,cy+my*8,0,cx,cy,R*.5);g.addColorStop(0,"rgba(160,235,255,.5)");g.addColorStop(.25,"rgba(90,120,255,.2)");g.addColorStop(1,"rgba(60,60,200,0)");x.globalAlpha=Math.min(1,t/2);x.fillStyle=g;x.fillRect(cx-R,cy-R,2*R,2*R);
+for(const p of P){const k=Math.min(1,Math.max(0,(t-p.d)/2.4)),e=1-Math.pow(1-k,3),a=p.a+t*.075*(1.5-p.u)+(1-e)*p.da,r=R*(p.r+(1-e)*1.5),q=.35+p.u*.9,X=cx+Math.cos(a)*r+mx*16*q,Y=cy+Math.sin(a)*r*.8+Math.cos(a)*r*.16+my*16*q;
+x.globalAlpha=e*(.62+.3*Math.sin(t*1.6+p.f));x.fillStyle=p.c;x.beginPath();x.arc(X,Y,p.s,0,6.3);x.fill()}
+raf=!tiho&&vid?requestAnimationFrame(ris):0}
+razm();raf=requestAnimationFrame(ris);addEventListener("resize",()=>{razm();if(tiho)requestAnimationFrame(ris)});
+addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+new IntersectionObserver(r=>{vid=r[0].isIntersecting;if(vid&&!raf&&!tiho)raf=requestAnimationFrame(ris)}).observe(c)})();
+(()=>{const pl=document.getElementById("plot"),W=JSON.parse(pl.dataset.w);let z=5,br=0;
+const gore=e=>{e.style.zIndex=++z};
+function zat(e,o){e.remove();if(o)o.focus({preventScroll:true})}
+function otv(k,o){let e=document.getElementById("pr-"+k);if(e){k==="menyu"?zat(e):gore(e);return}const d=W[k],m=innerWidth<800&&k!=="menyu"?1.45:1,s=Math.min(d.w*m,88);e=document.createElement("div");e.className="pr";e.id="pr-"+k;e.setAttribute("role","group");e.setAttribute("aria-label",d.n);e.style.width=s+"%";
+if(k==="menyu"){e.style.left=d.x+"%";e.style.bottom=d.b+"%";e.style.cursor="default"}else{const hh=s*d.h*16/9;e.style.left=Math.min(d.x+br%3*3,99-s)+"%";e.style.top=Math.max(1,Math.min(d.y+br%3*3,92-hh))+"%";br++}
+const i=new Image;i.src=d.f;i.alt=d.n;i.draggable=false;e.append(i);
+if(k!=="menyu"){const b=document.createElement("button");b.type="button";b.textContent=b.ariaLabel=pl.dataset.z+": "+d.n;b.onclick=()=>zat(e,o);e.append(b);
+e.onpointerdown=v=>{gore(e);if(v.target===b)return;const p=pl.getBoundingClientRect(),q=e.getBoundingClientRect(),dx=v.clientX-q.left,dy=v.clientY-q.top;e.setPointerCapture(v.pointerId);e.onpointermove=n=>{e.style.left=Math.max(-q.width*.6,Math.min(p.width-60,n.clientX-p.left-dx))/p.width*100+"%";e.style.top=Math.max(0,Math.min(p.height*.9,n.clientY-p.top-dy))/p.height*100+"%"}};e.onpointerup=e.onpointercancel=()=>{e.onpointermove=null}}
+gore(e);pl.append(e)}
+document.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{const k=b.dataset.o;document.querySelectorAll(".sv").forEach(s=>s.classList.remove("sv"));if(k!=="menyu"){const m=document.getElementById("pr-menyu");if(m)m.remove()}k==="nishto"?pl.querySelectorAll(".pr").forEach(e=>e.remove()):otv(k,b)});
+addEventListener("keydown",e=>{if(e.key==="Escape"){const p=[...pl.querySelectorAll(".pr")].sort((a,b)=>b.style.zIndex-a.style.zIndex)[0];if(p)p.remove()}})})();
+</script></body></html>

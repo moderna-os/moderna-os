@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="bg"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ръководство за Moderna OS</title><link rel="icon" href="snimki/ikona.svg"><style>
+:root{--f:#f4f6fb;--k:#fff;--t:#1a2233;--s:#55607a;--r:#d9dfec;--a:#0b62c4;--v:#fff4d6;--vr:#d9a300}
+@media(prefers-color-scheme:dark){:root{--f:#0e1525;--k:#172138;--t:#e6ebf7;--s:#a3aec6;--r:#2a3858;--a:#5cb0ff;--v:#2c2710;--vr:#c99a1a}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;background:var(--f);color:var(--t);font:17px/1.6 Inter,"Noto Sans",sans-serif;display:grid;grid-template-columns:280px minmax(0,1fr)}
+nav{position:sticky;top:0;height:100vh;overflow:auto;padding:1.4rem 1rem;background:var(--k);border-right:1px solid var(--r)}
+nav .ime{display:flex;gap:.6rem;align-items:center;font-weight:700;margin-bottom:1rem}nav .ime img{width:40px;height:40px}
+nav input{width:100%;padding:.55rem .7rem;font:inherit;font-size:.95rem;color:inherit;background:var(--f);border:1px solid var(--s);border-radius:8px}
+nav ul{list-style:none;padding:0;margin:.8rem 0}nav li a{display:block;padding:.4rem .6rem;border-radius:8px;color:inherit;text-decoration:none}nav li a:hover,nav li a.tuk{background:var(--f);color:var(--a)}
+a{color:var(--a)}:focus-visible{outline:3px solid var(--a);outline-offset:2px}.ezik{font-size:.95rem;padding:0 .6rem}
+main{max-width:860px;padding:2rem 2.2rem 5rem}section{margin-bottom:3.2rem}h1{font-size:2rem;line-height:1.2;margin:0 0 1.6rem}h2{font-size:1.5rem;margin:0 0 .8rem;padding-bottom:.4rem;border-bottom:1px solid var(--r)}h3{font-size:1.12rem;margin:1.6rem 0 .3rem}
+.lead{font-size:1.12rem}li{margin:.35rem 0}figure{margin:1.2rem 0}figure img{display:block;max-width:100%;height:auto;border-radius:10px;border:1px solid var(--r)}figure.mal img{max-height:340px;width:auto}figcaption{color:var(--s);font-size:.92rem;margin-top:.4rem}
+.vnim{background:var(--v);border:1px solid var(--vr);border-radius:10px;padding:.8rem 1rem}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:.5rem .7rem;border-bottom:1px solid var(--r);vertical-align:top}th{color:var(--s);font-weight:600}
+kbd{display:inline-block;padding:0 .45rem;border:1px solid var(--s);border-bottom-width:2px;border-radius:6px;background:var(--k);font:.9em Inter,sans-serif}code,pre{font-family:"Noto Sans Mono",monospace;font-size:.92em;background:var(--k);border:1px solid var(--r);border-radius:6px}code{padding:.1rem .35rem;overflow-wrap:anywhere}pre{padding:.8rem 1rem;overflow:auto}
+details{background:var(--k);border:1px solid var(--r);border-radius:10px;padding:.7rem 1rem;margin:.6rem 0}summary{cursor:pointer;font-weight:600}
+#nyama{display:none}[hidden]{display:none!important}
+@media(max-width:820px){body{display:block}nav{position:static;height:auto;border:0;border-bottom:1px solid var(--r)}main{padding:1.4rem 1rem 4rem}}
+@media print{nav{display:none}body{display:block;background:#fff;color:#000}section{break-inside:auto}details>*{display:block}}
+</style></head><body>
+<nav aria-label="Раздели"><div class="ime"><img src="snimki/ikona.svg" alt="">Ръководство за Moderna OS</div><input id="t" type="search" placeholder="Търси в ръководството" aria-label="Търси в ръководството"><ul><li><a href="#kakvo">Какво е Moderna OS</a></li><li><a href="#plot">Какво виждаш на екрана</a></li><li><a href="#nachalo">Първи стъпки</a></li><li><a href="#windows">В Windows беше така, тук е така</a></li><li><a href="#faylove">Файлове, дискове и флашки</a></li><li><a href="#programi">Програми и обновяване</a></li><li><a href="#nashite">Нашите програми</a></li><li><a href="#klavishi">Полезни клавиши</a></li><li><a href="#sigurnost">Сигурност</a></li><li><a href="#problem">Ако нещо се обърка</a></li></ul><p class="ezik"><a href="en.html" lang="en">English</a></p></nav>
+<main><h1>Ръководство за Moderna OS</h1><p id="nyama">Няма такова. Опитай с друга дума.</p>
+<section id="kakvo"><h2>Какво е Moderna OS</h2>
+<p class="lead">Moderna OS е система за компютър, направена в България: за дома, училището и офиса. Прави същото, което прави и Windows: интернет, документи, снимки, музика, печат.</p>
+<ul><li><b>Безплатна е</b> и не те кара да правиш акаунт.</li>
+<li><b>Стъпва на Debian и KDE Plasma</b> – познати и проверени основи. Върху тях сме сложили наш вид и наши програми.</li>
+<li><b>Нашите програми са прости:</b> правят по едно нещо и казват какво ще сменят, преди да го сменят.</li>
+<li><b>Говори български и английски.</b> Самата система може и на много други езици.</li></ul>
+<p class="vnim"><b>Това е ранно издание.</b> Дръж копие на важните си файлове на друг диск, както с всяка система.</p>
+</section>
+<section id="plot"><h2>Какво виждаш на екрана</h2>
+<figure><img src="snimki/bg-plot.webp" width="1200" height="675" loading="lazy" alt="Плотът след първото влизане"><figcaption>Плотът след първото влизане</figcaption></figure>
+<p><b>Вляво, отгоре надолу:</b></p>
+<ul><li><b>Моят компютър</b> – твоите папки, дисковете и флашките.</li><li><b>Програми</b> – оттук се слагат и махат програми.</li><li><b>Ръководство</b> – това, което четеш.</li><li><b>Кошче</b> – изтритото стои тук, докато не го изпразниш.</li></ul>
+<p>Иконите се редят така при нов потребител. Ако вече си си подредил плота, не го пипаме.</p>
+<p><b>Лентата долу, отляво надясно:</b></p>
+<ul><li><b>Бутонът със спиралата</b> отваря менюто. Отваря го и клавишът <kbd>Win</kbd>.</li><li><b>Всички прозорци</b> показва отворените прозорци наведнъж.</li><li>Бързите програми: настройки, файлове, интернет, документи.</li><li><b>Вдясно</b> са езикът на клавиатурата, мрежата, звукът, Bluetooth и часът.</li><li><b>Най-вдясно</b> е бутонът, който скрива прозорците и показва плота.</li></ul>
+<figure><img src="snimki/bg-menyu.webp" width="1200" height="675" loading="lazy" alt="Менюто: най-бързо е да напишеш името на програмата"><figcaption>Менюто: най-бързо е да напишеш името на програмата</figcaption></figure>
+<p>За времето горе вдясно напиши своя град. Тогава прогнозата се тегли от интернет за него.</p>
+</section>
+<section id="nachalo"><h2>Първи стъпки</h2>
+<ol class="st"><li><b>Свържи се с интернет.</b> Натисни иконата за мрежата долу вдясно, избери своята Wi-Fi и въведи паролата ѝ. С кабел става само.</li>
+<li><b>Обнови.</b> Отвори <b>Програми</b> → <b>Актуализации</b> → обнови всичко. Първия път може да отнеме повече време.</li>
+<li><b>Провери драйверите.</b> Отвори <b>Модерна Драйвери</b> от менюто. Отгоре пише дали всичко е наред. Ако не е, натисни „Поправи…“.</li>
+<li><b>Добави принтера.</b> Включи го. Много принтери се намират сами. Ако не стане, отвори <b>Модерна Печат</b> → „Настройки“.</li>
+<li><b>Пренеси файловете си.</b> Пъхни флашката или диска и отвори <b>Моят компютър</b>.</li></ol>
+<h3>Писане на български</h3>
+<p>Езикът се сменя с <kbd>Alt</kbd>+<kbd>Shift</kbd> или с натискане върху <b>us</b> / <b>bg</b> долу вдясно. По подразбиране българската подредба е фонетична: „а“ е на A, „б“ е на B. За другата (БДС) отвори <b>Системни настройки</b> → <b>Клавиатура</b> и добави „Български“ без „фонетична“.</p>
+<h3>Светло или тъмно</h3>
+<p>Напиши в менюто <b>Светло / Тъмно</b> и натисни. Сменя се целият вид. Второ натискане го връща.</p>
+<h3>По-едри букви</h3>
+<p><b>Системни настройки</b> → <b>Екран и монитор</b> → увеличи мащаба, например на 125%.</p>
+</section>
+<section id="windows"><h2>В Windows беше така, тук е така</h2>
+<table><tr><th>В Windows</th><th>В Moderna OS</th></tr>
+<tr><td>Старт</td><td>Бутонът със спиралата или клавишът <kbd>Win</kbd></td></tr>
+<tr><td>Този компютър</td><td>Моят компютър</td></tr>
+<tr><td>File Explorer</td><td>Синята папка в лентата (Dolphin), <kbd>Win</kbd>+<kbd>E</kbd></td></tr>
+<tr><td>Контролен панел, Настройки</td><td>Системни настройки, <kbd>Win</kbd>+<kbd>I</kbd></td></tr>
+<tr><td>Microsoft Store</td><td>Програми (Discover)</td></tr>
+<tr><td>Диспечер на задачите</td><td>Наблюдение на системата, <kbd>Win</kbd>+<kbd>Esc</kbd></td></tr>
+<tr><td>Word, Excel, PowerPoint</td><td>LibreOffice или ONLYOFFICE; отварят .docx, .xlsx и .pptx</td></tr>
+<tr><td>Outlook</td><td>Thunderbird</td></tr>
+<tr><td>Диск C:, D:</td><td>Система, Лични файлове и имената на дисковете. Букви няма.</td></tr>
+<tr><td>Инсталиране със setup.exe</td><td>От „Програми“. За .exe виж „Програми за Windows“.</td></tr>
+<tr><td>Windows Update</td><td>Програми → Актуализации</td></tr>
+<tr><td>Диспечер на устройствата</td><td>Модерна Драйвери</td></tr></table>
+<h3>Файловете от Windows</h3>
+<p>Ако Windows е на същия компютър, дялът му се вижда в <b>Моят компютър</b>. Ако можеш да четеш, но не и да записваш там, Windows не е изключен докрай: пусни го и избери „Рестартиране“, не „Изключване“.</p>
+<h3 id="exe">Програми за Windows</h3>
+<p>Част от тях тръгват и тук, с <b>Windows приложения</b> от менюто. То идва с изданието „Пълна“. При „Lite“ се слага с <code>sudo apt install windows-ng</code> в Konsole.</p>
+<p>После щракни с десния бутон върху .exe или .msi → „Инсталирай Windows приложение“.</p>
+<p class="vnim"><b>Не всяка програма тръгва.</b> Новият Microsoft Office, Adobe и програми със свои драйвери често не вървят. Ако работата ти зависи от такава програма, провери я, преди да махнеш Windows.</p>
+</section>
+<section id="faylove"><h2>Файлове, дискове и флашки</h2>
+<figure><img src="snimki/bg-kompyutar.webp" width="902" height="515" loading="lazy" alt="Моят компютър: папките горе, дисковете долу"><figcaption>Моят компютър: папките горе, дисковете долу</figcaption></figure>
+<ul><li>Двойно щракване отваря файл или папка в Dolphin. В „Моят компютър“ стига едно.</li>
+<li><b>Флашка:</b> пъхни я, отвори „Моят компютър“ и натисни върху нея. Преди да я извадиш, натисни <b>Извади</b> и изчакай съобщението.</li>
+<li><b>Изтриване:</b> <kbd>Delete</kbd> праща в кошчето. <kbd>Shift</kbd>+<kbd>Delete</kbd> трие завинаги.</li>
+<li><b>Връщане от кошчето:</b> отвори го, десен бутон върху файла → „Възстановяване“.</li></ul>
+<figure><img src="snimki/bg-faylove.webp" width="762" height="575" loading="lazy" alt="Dolphin: папките вляво са бързи пътища"><figcaption>Dolphin: папките вляво са бързи пътища</figcaption></figure>
+<h3>Копие на важното</h3>
+<p>Най-простото копие е второто: отвори в Dolphin папката „Документи“, натисни „Разделяне“ и отвори отсреща външния диск. Влачи от едната страна в другата. Правѝ го редовно.</p>
+<p>Ако ползваш сървър Nextcloud, програмата за него е в менюто и папките се пазят сами.</p>
+</section>
+<section id="programi"><h2>Програми и обновяване</h2>
+<figure><img src="snimki/bg-discover.webp" width="938" height="737" loading="lazy" alt="Програми (Discover)"><figcaption>Програми (Discover)</figcaption></figure>
+<ul><li><b>Слагане:</b> отвори <b>Програми</b>, напиши името и натисни „Инсталиране“.</li>
+<li><b>Махане:</b> <b>Програми</b> → <b>Инсталирани</b> → „Премахване“.</li>
+<li><b>Обновяване:</b> когато има нещо ново, долу вдясно излиза известие. Отвори <b>Актуализации</b> и обнови всичко. Така идват и новите неща от Moderna.</li></ul>
+<p>Обновяването може да поиска рестарт. Не изключвай компютъра, докато върви; лаптопа го дръж на ток.</p>
+<h3>Откъде да теглиш</h3>
+<p>Търси първо в „Програми“. Ако програмата я няма и сайтът ѝ дава файл <b>.deb</b> за Debian, изтегли го и щракни двойно. Прави го само от официалния сайт на програмата.</p>
+<h3>За по-опитни</h3>
+<p>Отвори Konsole (<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd>):</p>
+<pre>sudo apt update
+sudo apt full-upgrade</pre>
+<p>Преди да потвърдиш, прочети какво ще бъде премахнато.</p>
+</section>
+<section id="nashite"><h2>Нашите програми</h2>
+<p>Намираш ги в менюто. Най-бързо: <kbd>Win</kbd> и пишеш първите букви. Ако при теб някоя липсва, обнови системата и я сложи в Konsole, например <code>sudo apt install tuba-ng amp-ng drv-marka</code>.</p>
+<h3>Модерна Драйвери</h3><p>Проверява дали всяка част на компютъра си има драйвер. „Намери драйвери“ търси липсващите, „Поправи…“ показва какво ще сложи, преди да го сложи. „Върни както беше“ маха каквото програмата е сложила.</p>
+<h3>Модерна Печат</h3><figure class=mal><img src="snimki/bg-pechat.webp" width="562" height="655" loading="lazy" alt="Пускаш файла, избираш копия и печаташ"><figcaption>Пускаш файла, избираш копия и печаташ</figcaption></figure><p>Пусни файл в прозореца, избери копия, двустранно или черно-бяло и натисни „Печатай“. Оттук се сканира и се чистят заседнали задачи.</p>
+<h3>Модерна Зареждане</h3><p>Какво се вижда, докато компютърът тръгва: анимация, картинка, меню. Може и твоя картинка. Има „Върни“.</p>
+<h3>Модерна Захранване</h3><p>След колко минути изгасва екранът, кога заспива компютърът и какво става при затваряне на капака.</p>
+<h3>Модерна Камера</h3><figure class=mal><img src="snimki/bg-kamera.webp" width="1002" height="675" loading="lazy" alt="Камерите от мрежата на едно място"><figcaption>Камерите от мрежата на едно място</figcaption></figure><p>Гледа и записва охранителни IP камери (ONVIF или RTSP), без облак. Паролите се пазят в портфейла на KDE. С „Демо камера“ можеш да я пробваш и без истинска.</p>
+<h3>Туба-М</h3><figure class=mal><img src="snimki/bg-tuba.webp" width="462" height="675" loading="lazy" alt="Музика от YouTube, само звук"><figcaption>Музика от YouTube, само звук</figcaption></figure><p>Търсиш песен и се пуска само звукът. Първите секунди пише „Зарежда се…“ – така е нормално. Нужен е интернет.</p>
+<h3>Amp-ng</h3><figure class=mal><img src="snimki/bg-amp.webp" width="501" height="752" loading="lazy" alt="Плейър за твоята музика и интернет радио"><figcaption>Плейър за твоята музика и интернет радио</figcaption></figure><p>За музиката на диска ти. Влачи файлове или папка в прозореца. Има еквалайзер, плейлист и цветове по избор.</p>
+<h3>Игри-НГ</h3><p>Слага наведнъж нужното за игри: Steam, Lutris и други. Отметни какво искаш. „NVIDIA драйвер“ е само за компютър с карта NVIDIA.</p>
+<h3>Скрийнсейвър</h3><p>Космос, твои снимки или сняг върху плота, когато не пипаш компютъра. Може с ПИН или фигура. Те пазят от случайни хора, но не са истинско заключване. За него е <kbd>Win</kbd>+<kbd>L</kbd>.</p>
+<h3>Светло-нг</h3><p>Само за лаптопи ASUS, на които подсветката на клавиатурата изгасва при тръгване. Слага се в Konsole: <code>sudo apt install svetlo-ng</code></p>
+</section>
+<section id="klavishi"><h2>Полезни клавиши</h2>
+<table><tr><th>Клавиш</th><th>Какво прави</th></tr>
+<tr><td><kbd>Win</kbd></td><td>Менюто; веднага можеш да пишеш</td></tr>
+<tr><td><kbd>Alt</kbd>+<kbd>Shift</kbd></td><td>Сменя езика на клавиатурата</td></tr>
+<tr><td><kbd>Alt</kbd>+<kbd>Tab</kbd></td><td>Минава от прозорец в прозорец</td></tr>
+<tr><td><kbd>Win</kbd>+<kbd>Z</kbd></td><td>Всички прозорци (или мишката в горния ляв ъгъл)</td></tr>
+<tr><td><kbd>Win</kbd>+<kbd>D</kbd></td><td>Показва плота</td></tr>
+<tr><td><kbd>Win</kbd>+<kbd>←</kbd> / <kbd>→</kbd></td><td>Прозорецът заема половината екран</td></tr>
+<tr><td><kbd>Win</kbd>+<kbd>E</kbd></td><td>Файловете</td></tr>
+<tr><td><kbd>Win</kbd>+<kbd>I</kbd></td><td>Системни настройки</td></tr>
+<tr><td><kbd>Win</kbd>+<kbd>V</kbd></td><td>Последно копираните неща</td></tr>
+<tr><td><kbd>Win</kbd>+<kbd>.</kbd></td><td>Емотикони</td></tr>
+<tr><td><kbd>Print</kbd></td><td>Снимка на екрана</td></tr>
+<tr><td><kbd>Win</kbd>+<kbd>P</kbd></td><td>Втори екран или проектор</td></tr>
+<tr><td><kbd>Win</kbd>+<kbd>L</kbd></td><td>Заключва компютъра</td></tr>
+<tr><td><kbd>Alt</kbd>+<kbd>F4</kbd></td><td>Затваря прозореца</td></tr>
+<tr><td><kbd>Win</kbd>+<kbd>Ctrl</kbd>+<kbd>Esc</kbd></td><td>Затваря насила увиснал прозорец</td></tr></table>
+<figure><img src="snimki/bg-prozorci.webp" width="1200" height="675" loading="lazy" alt="Win+Z: всички прозорци наведнъж"><figcaption>Win+Z: всички прозорци наведнъж</figcaption></figure>
+</section>
+<section id="sigurnost"><h2>Сигурност</h2>
+<ul><li><b>Защитната стена е включена</b> още от инсталирането.</li>
+<li><b>В прозорците парола не се иска.</b> За удобство първият потребител слага програми и сменя настройки, без да я въвежда. Затова и всяка програма, която пуснеш, може да промени системата без въпрос. Пускай само програми, на които имаш доверие, и заключвай с <kbd>Win</kbd>+<kbd>L</kbd>, когато ставаш. В Konsole командите със <code>sudo</code> искат парола.</li>
+<li><b>Обновявай редовно.</b> Това пази най-много.</li>
+<li><b>Антивирусна:</b> вирусите за Windows обикновено не тръгват тук, но можеш да ги предадеш с файл. За проверка на флашка има <b>ClamTk</b>.</li>
+<li><b>Отдалечена помощ:</b> за нея има <b>RustDesk</b>. Давай номера и паролата му само на човек, когото познаваш и на когото ти си се обадил.</li></ul>
+<p class="vnim">Никой от Moderna OS няма да ти се обади да иска парола, пари или достъп до компютъра.</p>
+</section>
+<section id="problem"><h2>Ако нещо се обърка</h2>
+<details><summary>Програма увисна</summary><p>Натисни <kbd>Win</kbd>+<kbd>Ctrl</kbd>+<kbd>Esc</kbd> и щракни върху нея. Незаписаното в нея се губи.</p></details>
+<details><summary>Няма интернет</summary><p>Виж иконата долу вдясно и дали друго устройство има интернет. Изключи и включи Wi-Fi от нея. Ако изобщо няма Wi-Fi в списъка, свържи кабел или телефон по USB и пусни <b>Модерна Драйвери</b>.</p></details>
+<details><summary>Няма звук</summary><p>Натисни високоговорителя долу вдясно и избери друго устройство. Често звукът отива към монитора по HDMI.</p></details>
+<details><summary>Не печата</summary><p>Отвори <b>Модерна Печат</b>, натисни „Изчисти задачите“, изключи и включи принтера и пробвай пак.</p></details>
+<details><summary>Екранът е черен или картината е грешна след обновяване</summary><p>Рестартирай и още при логото на производителя натискай <kbd>Esc</kbd>, докато излезе меню. Избери „Advanced options“ и по-стария ред в списъка. Ако така тръгне, отвори <b>Модерна Драйвери</b>.</p><p>Менюто е скрито и бързо отминава. Докато всичко работи, отвори <b>Модерна Зареждане</b> и сложи 3 секунди чакане – после ще го хванеш лесно.</p></details>
+<details><summary>Плотът или лентата изчезнаха</summary><p>Натисни <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd>, напиши <code>systemctl --user restart plasma-plasmashell</code> и натисни Enter.</p></details>
+<details><summary>Компютърът не реагира на нищо</summary><p>Изчакай две минути. После дръж бутона за включване около 10 секунди. Незаписаното се губи.</p></details>
+<details><summary>Искам да мога да върна системата назад</summary><p>Инсталирай <b>Timeshift</b> от „Програми“ и направи снимка на системата преди голяма промяна. Тя връща системата и програмите, но не е копие на личните ти файлове.</p></details>
+<h3>Ако не стане</h3>
+<p>Опиши какво направи, какво видя и какво очакваше. Снимка на екрана помага. Пиши ни на <a href="https://github.com/moderna-os/moderna-os/issues">github.com/moderna-os/moderna-os/issues</a>. Страницата е публична: не слагай пароли и лични данни.</p>
+</section>
+<footer><small>Moderna OS е независим проект и няма връзка с Moderna, Inc.</small></footer></main><script>
+const t=document.getElementById("t"),S=[...document.querySelectorAll("section")],L=[...document.querySelectorAll("nav li")],D=[...document.querySelectorAll("details")];
+t.addEventListener("input",()=>{const d=t.value.toLowerCase().split(/\s+/).filter(Boolean);let n=0;const X=S.map(s=>s.textContent.toLowerCase()),vs=X.some(x=>d.every(w=>x.includes(w)));
+S.forEach((s,i)=>{const da=vs?d.every(w=>X[i].includes(w)):d.some(w=>X[i].includes(w));s.hidden=!da;L[i].hidden=!da;n+=da});
+D.forEach(e=>{e.open=d.length>0&&d.every(w=>e.textContent.toLowerCase().includes(w))});document.getElementById("nyama").style.display=n?"none":"block"});
+const o=new IntersectionObserver(r=>r.forEach(e=>{if(e.isIntersecting)L.forEach((l,i)=>l.firstChild.classList.toggle("tuk",S[i]===e.target))}),{rootMargin:"-10% 0px -80% 0px"});S.forEach(s=>o.observe(s));
+addEventListener("beforeprint",()=>D.forEach(e=>e.open=true));
+</script></body></html>
