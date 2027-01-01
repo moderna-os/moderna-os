@@ -69,7 +69,7 @@ details{background:var(--k);border:1px solid var(--r);border-radius:10px;padding
 <h3>Your Windows files</h3>
 <p>If Windows is on the same computer, its partition appears in <b>My Computer</b>. If you can read but not write there, Windows was not fully shut down: start it and choose “Restart”, not “Shut down”.</p>
 <h3 id="exe">Windows programs</h3>
-<p>Some of them run here too, with <b>Windows приложения</b> (Windows apps) from the menu. It comes with the “Full” edition. On “Lite”, install it with <code>sudo apt install windows-ng</code> in Konsole. This tool is in Bulgarian only for now.</p>
+<p>Some of them run here too, with <b>Windows Apps</b> from the menu. It comes with the “Full” edition. On “Lite”, install it with <code>sudo apt install windows-ng</code> in Konsole.</p>
 <p>Then right-click an .exe or .msi file → „Инсталирай Windows приложение“ (Install Windows app).</p>
 <p class="vnim"><b>Not every program works.</b> The latest Microsoft Office, Adobe and programs with their own drivers often do not. If your work depends on one, test it before you remove Windows.</p>
 </section>
@@ -143,10 +143,10 @@ sudo apt full-upgrade</pre>
 <details><summary>No internet</summary><p>Look at the icon at the bottom right and check whether another device is online. Turn Wi-Fi off and on from it. If no Wi-Fi is listed at all, connect a cable or a phone by USB and run <b>Moderna Drivers</b>.</p></details>
 <details><summary>No sound</summary><p>Click the speaker at the bottom right and choose another device. Often the sound goes to the monitor over HDMI.</p></details>
 <details><summary>It does not print</summary><p>Open <b>Moderna Print</b>, click “Clear jobs”, switch the printer off and on and try again.</p></details>
-<details><summary>The screen is black or wrong after an update</summary><p>Restart and, as soon as the manufacturer’s logo appears, keep pressing <kbd>Esc</kbd> until a menu shows. Choose “Advanced options” and the older entry in the list. If that works, open <b>Moderna Drivers</b>.</p><p>The menu is hidden and passes quickly. While everything works, open <b>Moderna Boot</b> and set a wait of 3 seconds – then it is easy to catch.</p></details>
+<details><summary>The screen is black or wrong after an update</summary><p>Restart and, as soon as the manufacturer’s logo appears, keep pressing <kbd>Esc</kbd> until a menu shows. Choose “Advanced options” and the older entry in the list. If that works, open <b>Moderna Drivers</b>.</p><p>You have about 2 seconds. While everything works, open <b>Moderna Boot</b> and set a wait of 3 seconds – then it is easy to catch.</p></details>
 <details><summary>The desktop or the taskbar is gone</summary><p>Press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>T</kbd>, type <code>systemctl --user restart plasma-plasmashell</code> and press Enter.</p></details>
 <details><summary>The computer does not react to anything</summary><p>Wait two minutes. Then hold the power button for about 10 seconds. Anything not saved is lost.</p></details>
-<details><summary>I want to be able to take the system back</summary><p>Install <b>Timeshift</b> from “Apps” and make a snapshot before a big change. It restores the system and the programs, but it is not a copy of your personal files.</p></details>
+<details><summary>I want to be able to take the system back</summary><p>Open Konsole and type <code>sudo apt install snapshut-ng</code>. From then on, a snapshot of the system is taken before updates, at most once every 12 hours. The last three are kept. The first one can take several minutes and as much space as the system itself.</p><p>To go back: open <b>Timeshift</b>, choose a snapshot, click “Restore” and restart. If it asks for the snapshot type, choose BTRFS on such a disk, otherwise RSYNC. The system and the programs are restored; it is not a copy of your personal files.</p></details>
 <h3>If that does not help</h3>
 <p>Describe what you did, what you saw and what you expected. A screenshot helps. Write to us at <a href="https://github.com/moderna-os/moderna-os/issues">github.com/moderna-os/moderna-os/issues</a>. The page is public: leave out passwords and personal data.</p>
 </section>
