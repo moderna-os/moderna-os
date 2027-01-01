@@ -1,16 +1,16 @@
 Package: amp-ng
-Version: 0.2
-Architecture: all
-Maintainer: Nikolay Gurzov <351854558+nikogurzov@users.noreply.github.com>
-Installed-Size: 48
-Depends: python3 (>= 3.9), gir1.2-gtk-4.0, gir1.2-gstreamer-1.0, gir1.2-pango-1.0, gir1.2-gdkpixbuf-2.0, gstreamer1.0-plugins-good, python3-gi
-Filename: ./amp-ng_0.2_all.deb
-Size: 38572
-MD5sum: 72e2d23d77d181df1a21318edbbcb27d
-SHA1: 84919b382c05b1f0d65e11db17da37e2369da353
-SHA256: f27d08c65f24eb92a2a777666d55e8b2ba984f6fe5dd4fa83e7732498d470293
+Version: 0.3
 Section: sound
 Priority: optional
+Architecture: all
+Installed-Size: 48
+Depends: python3 (>= 3.9), gir1.2-gtk-4.0, gir1.2-gstreamer-1.0, gir1.2-pango-1.0, gir1.2-gdkpixbuf-2.0, gstreamer1.0-plugins-good, python3-gi
+Maintainer: Nikolay Gurzov <351854558+nikogurzov@users.noreply.github.com>
+Filename: ./amp-ng_0.3_all.deb
+Size: 39720
+MD5sum: 2a41452b66d076d47c5438a052edc5cc
+SHA1: 8fd4e6939bbab94d758fe281c3134c665670b28f
+SHA256: d90bc210d650926675a2458eff95bca6997b1637f6653e28f8cd381d361aaeac
 Description: ретро музикален плейър (GTK4 + GStreamer)
  LCD с големи цифри, бягащо заглавие, спектър, 10-лентов еквалайзер,
  плейлист с влачене, радио по адрес.
@@ -61,15 +61,15 @@ Description: проверка, търсене и инсталиране на д�
  Check, find and install drivers and firmware on Debian, with undo.
 
 Package: moderna-tema
-Version: 1.14
+Version: 1.15
 Architecture: all
 Maintainer: Moderna OS
 Depends: plymouth, initramfs-tools, python3, python3-pyside6.qtwidgets, xdg-user-dirs, libglib2.0-bin
-Filename: ./moderna-tema_1.14_all.deb
-Size: 96879312
-MD5sum: 6eb06b19aaf3c30d46494a0c99c878bb
-SHA1: 8be7b6a741cac88d35df8c76876775c385c4111d
-SHA256: 19811534200881ef214ecd03f80bed001bf11f07e849ec5546900c6bd3de95bd
+Filename: ./moderna-tema_1.15_all.deb
+Size: 96882464
+MD5sum: d62d6053f439db40452f93577a8c6bb1
+SHA1: bf5e4bcbe6a745922fb8447fd13322c1660d1561
+SHA256: 30aad0a14251c0d0845761dfaabc96d5338746701eebd00005512adf8bd65a18
 Description: Видът на Moderna OS
 
 Package: power-marka
@@ -97,16 +97,16 @@ Description: power settings GNOME hides
  Bulgarian and English interface.
 
 Package: printer-ng
-Version: 0.2
+Version: 0.3
 Architecture: all
 Maintainer: SimNet OS
 Depends: python3, python3-pyqt6, cups-client
 Recommends: skanpage | simple-scan, libreoffice-writer, libreoffice-calc
-Filename: ./printer-ng_0.2_all.deb
-Size: 4560
-MD5sum: 8c1ad6c5f0b54e4f2728c4aeaefec3cd
-SHA1: 488ed6be9b23672a6cd4bce3bc7947de09e94c34
-SHA256: 5ecdcfadcc608853343f69c0848fa142c2596abbce09a6e86f9019675d3ae00a
+Filename: ./printer-ng_0.3_all.deb
+Size: 5132
+MD5sum: b17b24428d2c77588b7757b3a73547a2
+SHA1: a848d7a127c0131594b42e21400a5461c6412197
+SHA256: 3bca3944b9218a95eea48f7134786290a8b4d79eebb03500dc67a3f8e2b5c1cb
 Description: Печат с едно пускане на файл (SimNet)
 
 Package: snapshut-ng
@@ -144,18 +144,18 @@ Description: връща подсветката на клавиатурата н�
  controller that goes dark when Linux boots. Runs at boot and on resume.
 
 Package: tuba-ng
-Version: 0.9
-Architecture: all
-Maintainer: Nikolay Gurzov <351854558+nikogurzov@users.noreply.github.com>
-Installed-Size: 28
-Depends: python3 (>= 3.9), python3-pyside6.qtwidgets, mpv, yt-dlp, python3-secretstorage
-Filename: ./tuba-ng_0.9_all.deb
-Size: 10620
-MD5sum: 8a42ebaf52cfebab7926d69543d71035
-SHA1: 1fd83c8b350165e77246970ce2096601eed09750
-SHA256: a5826e07f5f8a7662c7838f8683b143894e4534f50be1b894beb9162d187ae21
+Version: 0.10
 Section: sound
 Priority: optional
+Architecture: all
+Installed-Size: 28
+Depends: python3 (>= 3.9), python3-pyside6.qtwidgets, mpv, yt-dlp, nodejs, python3-secretstorage
+Maintainer: Nikolay Gurzov <351854558+nikogurzov@users.noreply.github.com>
+Filename: ./tuba-ng_0.10_all.deb
+Size: 11644
+MD5sum: d0e44680ff5105106815c5fce3b30436
+SHA1: 34f7ebd65baf23168d2c3ea20802e66e1735f75d
+SHA256: 84989991814c739cc723ad664016c293e0b87172593b102d9b5da81e15cf5541
 Description: търсачка и плеър за музика от YouTube, само звук
  Търсиш песен, пуска се само звукът, без видео и реклами. Вход не е нужен;
  по желание — през браузъра, в който вече си влязъл, за лични любими.
