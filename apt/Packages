@@ -124,6 +124,25 @@ Priority: optional
 Description: Снимка на системата преди обновяване
  Прави снимка с timeshift преди apt да смени пакети; пази последните 3.
 
+Package: svetlo-ng
+Version: 0.1.0
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.9), udev
+Maintainer: Nikolay Gurzov <351854558+nikogurzov@users.noreply.github.com>
+Homepage: https://github.com/nikogurzov/svetlo-ng
+Filename: ./svetlo-ng_0.1.0_all.deb
+Size: 5572
+MD5sum: 77bfe09a62d41e1d9676c62da99ca8c3
+SHA1: dbf5359202007cf619f840a22d300dfbaa11e663
+SHA256: a83837e43392228611b3732ea0b0e0ffeb72db84f6b4abf71843ff8ab2d9a1e8
+Description: връща подсветката на клавиатурата на лаптопи ASUS
+ За лаптопи, на които клавиатурата свети при пускане, но угасва, щом
+ зареди Linux. Работи сама при пускане и след заспиване.
+ Brings back the keyboard backlight on ASUS laptops with a HID LampArray
+ controller that goes dark when Linux boots. Runs at boot and on resume.
+
 Package: tuba-ng
 Version: 0.9
 Architecture: all
