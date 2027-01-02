@@ -77,16 +77,16 @@ Description: Moderna OS manual (Bulgarian and English)
  Ръководство за Moderna OS на български и английски, без интернет.
 
 Package: moderna-tema
-Version: 1.16
+Version: 1.17
 Architecture: all
 Maintainer: Moderna OS
 Depends: plymouth, initramfs-tools, python3, python3-pyside6.qtwidgets, xdg-user-dirs, libglib2.0-bin
 Recommends: moderna-rakovodstvo, drv-marka, boot-marka, printer-ng, tuba-ng, amp-ng
-Filename: ./moderna-tema_1.16_all.deb
-Size: 96954140
-MD5sum: 5ec611e6ec02a688e7f517f05b34dd88
-SHA1: 20a5fa839181c5bd7e70ef5c2148a38186e3737f
-SHA256: 7e9bf9a4a1a7994e9d603ce2cb16586e0245641cd2d5f7d0dc342f949e149d04
+Filename: ./moderna-tema_1.17_all.deb
+Size: 96961868
+MD5sum: ad3ed01713f93cb14ab097fdec0374b0
+SHA1: 15ee15cf55364febc71ab28831d65641275fc2eb
+SHA256: 5127b738ace7bc60d82c52bfd3fa8c39a3dbfcb16527301587b83024bd1d5020
 Description: Видът на Moderna OS
 
 Package: power-marka

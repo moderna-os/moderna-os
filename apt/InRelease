@@ -3,27 +3,27 @@ Hash: SHA512
 
 Architectures: amd64
 Codename: moderna
-Date: Fri, 01 Jan 2027 19:31:57 +0000
+Date: Sat, 02 Jan 2027 08:46:11 +0000
 Description: Собствени пакети на Moderna OS
 Label: Moderna OS
 Origin: Moderna OS
 Suite: stable
 MD5Sum:
- 2f836079ad659867897934fb175ee75d             8898 Packages
- 9b4d9b935791dec380f210c3217d66e1             3966 Packages.gz
+ e965f0ea6c918a7dc261f2f1a00206b2             8898 Packages
+ 905f622f7dc2b449ff14e430117de7cf             3965 Packages.gz
 SHA1:
- 88f7796cddf181e7013bf88bbbfb9b107522af8c             8898 Packages
- 1c69ca0864cde5ff361c25e2259fc1c80c759ab6             3966 Packages.gz
+ de238cef030b14edfbc4cb027c03769df09eb821             8898 Packages
+ a82457536cf4858fc8544cf3abce01cc5d3c1447             3965 Packages.gz
 SHA256:
- ed21c978cb2f55befd38ab6e684ebe2f1a3480df9ed20aa974d76a3b385a81d2             8898 Packages
- 1f0c27a0cabd547c7d980568db5062c35f6ea65048c6b0a2bea25c86531f4956             3966 Packages.gz
+ f620dbf60b3316014fc1c41448ef9ce83851eed63a69d4296d70b4abab335e9c             8898 Packages
+ 21084a6d6d80e5d0d4196440c68f5e111a6e84d709a5259934e61a193944bd04             3965 Packages.gz
 SHA512:
- 2cefac2bc190b5e42e69f0196cc9a7a5178215869b9e559e264c3cea43a717b0edf55f7ec95514d9639182c395f72902eff0d9e42fa431ed5c018be1ba65ccc7             8898 Packages
- e55a2d4bc8c341eae094d75f2e1ad25d0b026ca683ca0dc99b652c0cb303973c7b21cd24cf5e83815bb85990245e61ace7e7c93ff71f83ed834e2188d73d1e19             3966 Packages.gz
+ 9dea35fc7133489f57e28bc697d80c0318e19eb891dc0252dcfc40ecac9c4709edffc16754e7c128781bc94009f90d05e06c8d2a9a785b8765d4e36b11cb332c             8898 Packages
+ c0a6a5abf233f4797eefdb501e856a61d55a46dfbf402446c95bdf98736f74af2ea1481be1341c7884f4f596839ff067d84b4b10f689ad2a397612efcf99ede8             3965 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQo1kRwadOaloIDPHGLGnOdWIH63gUCazf/LQAKCRCLGnOdWIH6
-3uGSAQC2t5zIvcAjENHWGgmlwcJMIWSQMWWYe5ybri4b4S5eJgEAykuRi/nq3DWE
-vJvVAreqV+gpndW8lqFi2lPwyj2Kwws=
-=Nf9N
+iHUEARYKAB0WIQQo1kRwadOaloIDPHGLGnOdWIH63gUCazi5UwAKCRCLGnOdWIH6
+3peLAQDMdH97rLn1paKnRj4dYPK0vIxhZSQWHbrBw7j6vhdn2wEA5900bZSX63gd
+i5ofbV5vDBznuR12RKr0WwMeHBiPOgk=
+=VRX5
 -----END PGP SIGNATURE-----
